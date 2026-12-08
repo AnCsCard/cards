@@ -1,4 +1,5 @@
 """UU card maker. Usage: python3 card.py items.json
+import html
 Each item: {"theme": one of THEMES, "kind": "life"|"fact", "text": "..." (life) or "fact"/"joke"/"source" (fact), "out": "file.png"}"""
 import sys, json, html, asyncio, random
 from playwright.async_api import async_playwright
@@ -24,6 +25,9 @@ THEMES={
  "night":    ("#1C1530","#F1ECFA","#B4A6D6","#E7B4FF",dots(11,60,"#E7B4FF",1,2.2,.15,.5)+'<circle cx="940" cy="200" r="90" fill="#F5E9C8" opacity=".85"/><circle cx="980" cy="180" r="90" fill="#1C1530"/>'),
 }
 NEWS_CSS="""
+.hl.ph{font-size:76px;margin-top:10px}.take.ph{font-size:36px}
+.pic{margin-top:22px;position:relative}.pic img{display:block;width:100%;height:330px;object-fit:cover;border:3px solid #111}
+.pic .cr{font:italic 400 19px 'Lora',serif;margin-top:6px;opacity:.8}
 .np{width:1080px;height:1350px;position:relative;background:#EFE6D2;color:#161310;padding:70px 80px;font-family:'Lora'}
 .np:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 15%,rgba(120,90,40,.10),transparent 40%),radial-gradient(circle at 85% 80%,rgba(120,90,40,.12),transparent 45%)}
 .mast{position:relative;text-align:center;border-bottom:6px double #161310;padding-bottom:18px}
@@ -137,6 +141,14 @@ CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow
 .foot{position:absolute;left:100px;bottom:92px;font:600 30px 'Inter';color:var(--ink);opacity:.62}
 .foot b{font:800 30px 'Inter';margin-right:6px}
 .src{position:absolute;left:100px;right:100px;bottom:150px;font:500 26px 'Inter';color:var(--mu)}"""
+def photo_html(d):
+    """Optional real photo on a news card: d['photo'] = local image path, d['credit'] = credit line (public-domain or free-to-use images only)."""
+    if not d.get("photo"): return ""
+    import base64,mimetypes
+    mt=mimetypes.guess_type(d["photo"])[0] or "image/jpeg"
+    b=base64.b64encode(open(d["photo"],"rb").read()).decode()
+    return f'<div class="pic a3"><img src="data:{mt};base64,{b}"><div class="cr">{html.escape(d.get("credit",""))}</div></div>'
+
 def page(d):
     e=html.escape; bg,ink,mu,ac,svg=THEMES[d.get("theme","coffee")]
     if d["kind"] in ("play","game"):
@@ -157,7 +169,7 @@ def page(d):
         burst='<svg viewBox="0 0 100 100" style="position:absolute;inset:0"><polygon fill="#FFD400" stroke="#111" stroke-width="1.5" points="'+' '.join(f"{50+(48 if i%2==0 else 34)*__import__('math').cos(i*3.14159/12):.1f},{50+(48 if i%2==0 else 34)*__import__('math').sin(i*3.14159/12):.1f}" for i in range(24))+'"/></svg>'
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{ANIM_CSS}</style></head><body><div class="tb {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world’s most believable tabloid*</small></div><div class="burst a4">{burst}<span>{e(d.get("burst","TRUE!"))}</span></div><div class="hl a2">{d["headline_html"]}</div><div class="row"><div class="a3"><div class="photo"><div class="em">{e(d["emoji"])}</div></div><div class="cap">{e(d.get("caption","Photo: an artist’s best guess"))}</div></div><div class="body a5"><b>{e(d["fact"])}</b><p>{e(d["joke"])}</p></div></div><div class="tfoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">*It’s true. Source: {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="news":
-        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2">{e(d["headline"])}</div><div class="rule a3"></div><div class="take a3">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2{' ph' if d.get('photo') else ''}">{e(d["headline"])}</div>{photo_html(d)}<div class="rule a3"></div><div class="take a3{' ph' if d.get('photo') else ''}">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="life":
         paras=d["text"].split("\n\n")
         cls=lambda i:"a2" if i==0 else ("a5" if i==len(paras)-1 and len(paras)>2 else "a3")
