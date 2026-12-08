@@ -54,7 +54,7 @@ TAB_CSS="""
 .tb .body b{display:block;font:800 30px/1.25 'Inter';text-transform:uppercase;margin-bottom:18px}
 .tb .body p{white-space:pre-line;margin-top:14px}
 .tb .tfoot{position:absolute;left:60px;right:60px;bottom:56px;display:flex;justify-content:space-between;border-top:4px solid #111;padding-top:14px;font:700 26px 'Inter'}
-.tb .tfoot .s{font:500 22px 'Inter'}
+.tb .tfoot .s{font:500 22px 'Inter';max-width:620px;text-align:right;margin-left:24px}
 """
 GAME_CSS="""
 .gm .q{padding:40px 60px 10px;font:400 120px/0.95 'Anton';text-transform:uppercase}
@@ -136,7 +136,7 @@ CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow
 .joke{margin-top:54px;font:500 44px/1.3 'Inter';color:var(--mu);white-space:pre-line;position:relative}
 .foot{position:absolute;left:100px;bottom:92px;font:600 30px 'Inter';color:var(--ink);opacity:.62}
 .foot b{font:800 30px 'Inter';margin-right:6px}
-.src{position:absolute;right:100px;bottom:94px;font:500 26px 'Inter';color:var(--mu)}"""
+.src{position:absolute;left:100px;right:100px;bottom:150px;font:500 26px 'Inter';color:var(--mu)}"""
 def page(d):
     e=html.escape; bg,ink,mu,ac,svg=THEMES[d.get("theme","coffee")]
     if d["kind"] in ("play","game"):
