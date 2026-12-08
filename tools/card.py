@@ -56,6 +56,24 @@ TAB_CSS="""
 .tb .tfoot{position:absolute;left:60px;right:60px;bottom:56px;display:flex;justify-content:space-between;border-top:4px solid #111;padding-top:14px;font:700 26px 'Inter'}
 .tb .tfoot .s{font:500 22px 'Inter'}
 """
+GAME_CSS="""
+.gm .q{padding:40px 60px 10px;font:400 120px/0.95 'Anton';text-transform:uppercase}
+.gm .q em{font-style:normal;color:#D1191F}
+.gm .sub{padding:0 60px;font:italic 600 32px 'Lora'}
+.gm .opts{padding:64px 60px 0;display:grid;gap:48px}
+.gm .opt{display:flex;gap:32px;align-items:center;border:6px solid #111;background:#fff;padding:46px 36px;box-shadow:12px 12px 0 #111}
+.gm .opt .l{flex:none;width:120px;height:120px;display:flex;align-items:center;justify-content:center;font:400 72px/1 'Anton';color:#111;background:#FFD400;border:4px solid #111}
+.gm .opt.b .l{background:#D1191F;color:#fff}
+.gm .opt .h{font:400 70px/1.02 'Anton';text-transform:uppercase;text-wrap:balance}
+"""
+ED_CSS="""
+.ed .strip span:first-child{color:#8E2A1B}
+.ed .list{position:relative;margin-top:30px;display:grid;gap:26px}
+.ed .it{border-bottom:1px solid rgba(22,19,16,.35);padding-bottom:20px}
+.ed .it .k{font:700 20px 'Inter';letter-spacing:2.5px;text-transform:uppercase;color:#8E2A1B}
+.ed .it .h{font:400 50px/1.05 'Anton';text-transform:uppercase;margin-top:6px;text-wrap:balance}
+.ed .it .t{font:italic 500 28px/1.3 'Lora';margin-top:8px;color:#2A241C}
+"""
 ANIM_CSS="""
 @keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes slam{0%{opacity:0;transform:scale(1.35)}60%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
@@ -65,6 +83,8 @@ ANIM_CSS="""
 .anim .a3{animation:up .6s ease-out 2.4s both}
 .anim .a4{animation:spin .5s ease-out 1.5s both}
 .anim .a5{animation:up .6s ease-out 3.2s both}
+.anim .a6{animation:slam .6s ease-out 1.6s both}
+.anim .i1{animation:up .5s ease-out 1.0s both}.anim .i2{animation:up .5s ease-out 1.6s both}.anim .i3{animation:up .5s ease-out 2.2s both}.anim .i4{animation:up .5s ease-out 2.8s both}.anim .i5{animation:up .5s ease-out 3.4s both}
 """
 CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden}
 .c{width:1080px;height:1350px;position:relative;padding:150px 100px 170px;display:flex;flex-direction:column;justify-content:center;background:var(--bg);color:var(--ink)}
@@ -78,6 +98,11 @@ CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow
 .src{position:absolute;right:100px;bottom:94px;font:500 26px 'Inter';color:var(--mu)}"""
 def page(d):
     e=html.escape; bg,ink,mu,ac,svg=THEMES[d.get("theme","coffee")]
+    if d["kind"]=="game":
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{GAME_CSS}{ANIM_CSS}</style></head><body><div class="tb gm {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world&#8217;s most believable tabloid*</small></div><div class="q a1">Real or <em>Unbound?</em></div><div class="sub a1">One is true. One we made up. You decide.</div><div class="opts"><div class="opt a2"><div class="l">A</div><div class="h">{e(d["a"])}</div></div><div class="opt b a6"><div class="l">B</div><div class="h">{e(d["b"])}</div></div></div><div class="tfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">*Answer tonight. Reply A or B.</span></div></div></body></html>'
+    if d["kind"]=="edition":
+        items=''.join(f'<div class="it i{i+1}"><div class="k">{e(x.get("kicker",""))}</div><div class="h">{e(x["headline"])}</div><div class="t">{e(x["take"])}</div></div>' for i,x in enumerate(d["items"][:5]))
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ED_CSS}{ANIM_CSS}</style></head><body><div class="np ed {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>Sunday Edition</span><span>{e(d["date"])}</span></div><div class="list">{items}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">The week, in case you were napping</span></div></div></body></html>'
     foot='<div class="foot"><b>X</b> @unbridldUnbound</div>'
     if d["kind"]=="tabloid":
         burst='<svg viewBox="0 0 100 100" style="position:absolute;inset:0"><polygon fill="#FFD400" stroke="#111" stroke-width="1.5" points="'+' '.join(f"{50+(48 if i%2==0 else 34)*__import__('math').cos(i*3.14159/12):.1f},{50+(48 if i%2==0 else 34)*__import__('math').sin(i*3.14159/12):.1f}" for i in range(24))+'"/></svg>'
