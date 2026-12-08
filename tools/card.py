@@ -119,6 +119,22 @@ ED_CSS="""
 .ed .it .h{font:400 50px/1.05 'Anton';text-transform:uppercase;margin-top:6px;text-wrap:balance}
 .ed .it .t{font:italic 500 28px/1.3 'Lora';margin-top:8px;color:#2A241C}
 """
+AQ_CSS="""
+.aq{width:1080px;height:1350px;position:relative;overflow:hidden;padding:70px 80px 150px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 85% 8%,#2B3A78 0,#141A3A 45%,#0B0F24 100%);color:#F4F1FF;font-family:'Inter'}
+.aq .stars{position:absolute;inset:0}
+.aq .top{position:relative;display:flex;align-items:center;gap:22px}
+.aq .pill{white-space:nowrap;font:400 40px/1 'Archivo Black';letter-spacing:1px;background:var(--pb);color:var(--pf);padding:16px 26px 14px;border-radius:16px}
+.aq .sub{font:600 26px 'Inter';color:var(--sb)}
+.aq .q{position:relative;margin-top:44px;font:800 58px/1.13 'Inter';letter-spacing:-1px;text-wrap:balance}
+.aq .lbl{position:relative;margin-top:40px;font:800 24px 'Inter';letter-spacing:3px;text-transform:uppercase;color:var(--ac)}
+.aq .pts{position:relative;margin-top:18px;display:grid;gap:18px}
+.aq .pt{display:flex;gap:22px;align-items:flex-start;font:500 33px/1.3 'Inter';color:var(--bd)}
+.aq .pt .n{flex:none;width:52px;height:52px;border-radius:50%;background:var(--pb);color:var(--pf);font:800 28px/52px 'Inter';text-align:center;margin-top:-4px}
+
+.aq .pl{position:relative;margin-top:36px;font:800 44px/1.2 'Inter';color:var(--ac);white-space:pre-line}
+.aq .afoot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid currentColor;padding-top:16px;font:700 28px 'Inter';opacity:.8}
+.aq .afoot .s{font:500 21px 'Inter';max-width:560px;text-align:right}
+"""
 ANIM_CSS="""
 @keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes slam{0%{opacity:0;transform:scale(1.35)}60%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
@@ -129,7 +145,7 @@ ANIM_CSS="""
 .anim .a4{animation:spin .5s ease-out 1.5s both}
 .anim .a5{animation:up .6s ease-out 3.2s both}
 .anim .a6{animation:slam .6s ease-out 1.6s both}
-.anim .i1{animation:up .5s ease-out 1.0s both}.anim .i2{animation:up .5s ease-out 1.6s both}.anim .i3{animation:up .5s ease-out 2.2s both}.anim .i4{animation:up .5s ease-out 2.8s both}.anim .i5{animation:up .5s ease-out 3.4s both}
+.anim .i1{animation:up .5s ease-out 1.0s both}.anim .i2{animation:up .5s ease-out 1.6s both}.anim .i3{animation:up .5s ease-out 2.2s both}.anim .i4{animation:up .5s ease-out 2.8s both}.anim .i5{animation:up .5s ease-out 3.4s both}.anim .aq .i1{animation-delay:1.8s}.anim .aq .i2{animation-delay:2.8s}.anim .aq .i3{animation-delay:3.8s}.anim .aq .i4{animation-delay:4.8s}.anim .aq .a5{animation-delay:6s}
 """
 CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden}
 .c{width:1080px;height:1350px;position:relative;padding:150px 100px 170px;display:flex;flex-direction:column;justify-content:center;background:var(--bg);color:var(--ink)}
@@ -164,6 +180,20 @@ def page(d):
     if d["kind"]=="edition":
         items=''.join(f'<div class="it i{i+1}"><div class="k">{e(x.get("kicker",""))}</div><div class="h">{e(x["headline"])}</div><div class="t">{e(x["take"])}</div></div>' for i,x in enumerate(d["items"][:5]))
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ED_CSS}{ANIM_CSS}</style></head><body><div class="np ed {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>Sunday Edition</span><span>{e(d["date"])}</span></div><div class="list">{items}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">The week, in case you were napping</span></div></div></body></html>'
+    if d["kind"]=="ask":
+        SER={"3am":("radial-gradient(circle at 85% 8%,#2B3A78 0,#141A3A 45%,#0B0F24 100%)","#FFC94A","#141A3A","#FFC94A","#2E3B80","#F4F1FF","#E3E6FA","#AEB6E8","3 A.M. QUESTIONS","Asked instead of sleeping","stars"),
+             "friend":("linear-gradient(160deg,#FFE3EC 0,#FFD0DE 100%)","#2B1630","#FFE3EC","#C2185B","#2B1630","#2B1630","#4A2D4F","#8A5A78","ASKING FOR A FRIEND","The friend is me","hearts"),
+             "couch":("linear-gradient(170deg,#3B2416 0,#24150C 100%)","#FF8A3D","#24150C","#FFB067","#5A3622","#FFF3E6","#F1DDC8","#C9A88C","COUCH QUESTIONS","Answered without getting up","dots"),
+             "nobody":("linear-gradient(165deg,#E9F7C8 0,#CDEB8B 100%)","#18300F","#E9F7C8","#2E7D32","#18300F","#18300F","#2C4421","#55703F","QUESTIONS NOBODY ASKED","Answered anyway","grid")}
+        bg,pb,pf,acc,nb,ink,body,subc,label,subt,deco=SER[d.get("series","3am")]
+        d=dict(d); d.setdefault("sub",subt)
+        import random as _r; rr=_r.Random(len(d["question"]))
+        if deco=="stars": stars=''.join(f'<circle cx="{rr.randint(0,1080)}" cy="{rr.randint(0,1350)}" r="{rr.uniform(1,3):.1f}" fill="#fff" opacity="{rr.uniform(.15,.6):.2f}"/>' for _ in range(70))+'<circle cx="1010" cy="62" r="34" fill="#FFE9A8" opacity=".9"/><circle cx="994" cy="52" r="31" fill="#18204A"/>'
+        elif deco=="hearts": stars=''.join(f'<text x="{rr.randint(0,1040)}" y="{rr.randint(40,1350)}" font-size="{rr.randint(26,60)}" fill="#E57FA3" opacity="{rr.uniform(.12,.3):.2f}" transform="rotate({rr.randint(-25,25)})">&#9829;</text>' for _ in range(26))
+        elif deco=="dots": stars=''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="#FF8A3D" opacity=".08"/>' for x in range(20,1080,48) for y in range(20,1350,48))
+        else: stars=''.join(f'<line x1="{x}" y1="0" x2="{x}" y2="1350" stroke="#2E7D32" stroke-width="1" opacity=".1"/>' for x in range(0,1080,54))+''.join(f'<line x1="0" y1="{y}" x2="1080" y2="{y}" stroke="#2E7D32" stroke-width="1" opacity=".1"/>' for y in range(0,1350,54))
+        pts=''.join(f'<div class="pt i{i+1}"><div class="n">{i+1}</div><div>{e(x)}</div></div>' for i,x in enumerate(d["points"][:5]))
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{AQ_CSS}{ANIM_CSS}</style></head><body><div class="aq {d.get("_anim","")}" style="background:{bg};color:{ink};--pb:{pb};--pf:{pf};--ac:{acc};--nb:{nb};--bd:{body};--sb:{subc}"><svg class="stars" viewBox="0 0 1080 1350">{stars}</svg><div class="top a1"><span class="pill"{' style="font-size:32px"' if len(label)>18 else ''}>{label}</span><span class="sub">{e(d["sub"])}</span></div><div class="q a2">{e(d["question"])}</div><div class="lbl a1">The actual answer</div><div class="pts">{pts}</div><div class="pl a5">{e(d["punch"])}</div><div class="afoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">Sources: {e(d["source"])}</span></div></div></body></html>'
     foot='<div class="foot"><b>X</b> @unbridldUnbound</div>'
     if d["kind"]=="tabloid":
         burst='<svg viewBox="0 0 100 100" style="position:absolute;inset:0"><polygon fill="#FFD400" stroke="#111" stroke-width="1.5" points="'+' '.join(f"{50+(48 if i%2==0 else 34)*__import__('math').cos(i*3.14159/12):.1f},{50+(48 if i%2==0 else 34)*__import__('math').sin(i*3.14159/12):.1f}" for i in range(24))+'"/></svg>'
