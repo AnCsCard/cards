@@ -39,8 +39,8 @@ NEWS_CSS="""
 TAB_CSS="""
 .tb{width:1080px;height:1350px;position:relative;background:#F4F0E6;color:#111;overflow:hidden}
 .tb .band{background:#D1191F;color:#fff;padding:26px 60px 22px;display:flex;justify-content:space-between;align-items:flex-end}
-.tb .band h1{font:400 128px/0.9 'Anton';letter-spacing:1px;transform:skewX(-6deg)}
-.tb .band small{font:700 24px/1.2 'Inter';text-transform:uppercase;letter-spacing:1px;text-align:right;max-width:330px}
+.tb .band h1{font:400 104px/0.95 'Anton';letter-spacing:1px;transform:skewX(-6deg);white-space:nowrap}
+.tb .band small{font:700 20px/1.2 'Inter';text-transform:uppercase;letter-spacing:1px;text-align:right;max-width:260px}
 .tb .burst{position:absolute;right:46px;top:232px;width:250px;height:250px;z-index:3}
 .tb .burst span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 64px/1 'Anton';color:#111;transform:rotate(-12deg)}
 .tb .hl{padding:44px 60px 0;font:400 112px/0.98 'Anton';text-transform:uppercase;text-wrap:balance;max-width:880px;position:relative;z-index:2}
@@ -81,9 +81,9 @@ def page(d):
     foot='<div class="foot"><b>X</b> @unbridldUnbound</div>'
     if d["kind"]=="tabloid":
         burst='<svg viewBox="0 0 100 100" style="position:absolute;inset:0"><polygon fill="#FFD400" stroke="#111" stroke-width="1.5" points="'+' '.join(f"{50+(48 if i%2==0 else 34)*__import__('math').cos(i*3.14159/12):.1f},{50+(48 if i%2==0 else 34)*__import__('math').sin(i*3.14159/12):.1f}" for i in range(24))+'"/></svg>'
-        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{ANIM_CSS}</style></head><body><div class="tb {d.get("_anim","")}"><div class="band a1"><h1>The Oddity</h1><small>The world’s most believable tabloid*</small></div><div class="burst a4">{burst}<span>{e(d.get("burst","TRUE!"))}</span></div><div class="hl a2">{d["headline_html"]}</div><div class="row"><div class="a3"><div class="photo"><div class="em">{e(d["emoji"])}</div></div><div class="cap">{e(d.get("caption","Photo: an artist’s best guess"))}</div></div><div class="body a5"><b>{e(d["fact"])}</b><p>{e(d["joke"])}</p></div></div><div class="tfoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">*It’s true. Source: {e(d["source"])}</span></div></div></body></html>'
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{ANIM_CSS}</style></head><body><div class="tb {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world’s most believable tabloid*</small></div><div class="burst a4">{burst}<span>{e(d.get("burst","TRUE!"))}</span></div><div class="hl a2">{d["headline_html"]}</div><div class="row"><div class="a3"><div class="photo"><div class="em">{e(d["emoji"])}</div></div><div class="cap">{e(d.get("caption","Photo: an artist’s best guess"))}</div></div><div class="body a5"><b>{e(d["fact"])}</b><p>{e(d["joke"])}</p></div></div><div class="tfoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">*It’s true. Source: {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="news":
-        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbound Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2">{e(d["headline"])}</div><div class="rule a3"></div><div class="take a3">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2">{e(d["headline"])}</div><div class="rule a3"></div><div class="take a3">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="life":
         paras=d["text"].split("\n\n")
         cls=lambda i:"a2" if i==0 else ("a5" if i==len(paras)-1 and len(paras)>2 else "a3")
