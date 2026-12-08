@@ -160,10 +160,11 @@ def page(d):
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2">{e(d["headline"])}</div><div class="rule a3"></div><div class="take a3">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="life":
         paras=d["text"].split("\n\n")
-        if len(paras)>1 and not d.get("full"): paras=paras[1:]  # first paragraph is the post text; card carries the rest
         cls=lambda i:"a2" if i==0 else ("a5" if i==len(paras)-1 and len(paras)>2 else "a3")
-        n=sum(len(x) for x in paras); fs=96 if n<70 else 84 if n<120 else 74 if n<180 else 66
-        inner=f'<div class="life" style="font-size:{fs}px">'+''.join(f'<p class="{cls(i)}">{e(x)}</p>' for i,x in enumerate(paras))+'</div>'
+        n=sum(len(x) for x in paras); fs=92 if n<70 else 80 if n<120 else 70 if n<170 else 62 if n<220 else 56
+        # the whole joke is on the card (posts go out with no caption): setup a little smaller, punchline full size
+        st=lambda i:'' if i==len(paras)-1 or len(paras)==1 else ' style="font-size:.8em;font-weight:500;opacity:.82"'
+        inner=f'<div class="life" style="font-size:{fs}px">'+''.join(f'<p class="{cls(i)}"{st(i)}>{e(x)}</p>' for i,x in enumerate(paras))+'</div>'
     else:
         inner=f'<div class="tag a1">Strange but true</div><div class="fact a2">{e(d["fact"])}</div><div class="joke a3">{e(d["joke"])}</div><div class="src">Source: {e(d["source"])}</div>'
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{ANIM_CSS}</style></head><body><div class="c {d.get("_anim","")}" style="--bg:{bg};--ink:{ink};--mu:{mu};--ac:{ac}"><svg class="m" viewBox="0 0 1080 1350">{svg}</svg>{inner}{foot}</div></body></html>'
