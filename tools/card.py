@@ -160,8 +160,10 @@ def page(d):
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2">{e(d["headline"])}</div><div class="rule a3"></div><div class="take a3">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="life":
         paras=d["text"].split("\n\n")
+        if len(paras)>1 and not d.get("full"): paras=paras[1:]  # first paragraph is the post text; card carries the rest
         cls=lambda i:"a2" if i==0 else ("a5" if i==len(paras)-1 and len(paras)>2 else "a3")
-        inner='<div class="life">'+''.join(f'<p class="{cls(i)}">{e(x)}</p>' for i,x in enumerate(paras))+'</div>'
+        n=sum(len(x) for x in paras); fs=96 if n<70 else 84 if n<120 else 74 if n<180 else 66
+        inner=f'<div class="life" style="font-size:{fs}px">'+''.join(f'<p class="{cls(i)}">{e(x)}</p>' for i,x in enumerate(paras))+'</div>'
     else:
         inner=f'<div class="tag a1">Strange but true</div><div class="fact a2">{e(d["fact"])}</div><div class="joke a3">{e(d["joke"])}</div><div class="src">Source: {e(d["source"])}</div>'
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{ANIM_CSS}</style></head><body><div class="c {d.get("_anim","")}" style="--bg:{bg};--ink:{ink};--mu:{mu};--ac:{ac}"><svg class="m" viewBox="0 0 1080 1350">{svg}</svg>{inner}{foot}</div></body></html>'
@@ -175,20 +177,24 @@ async def render(pg,d):
     if d["kind"]=="tabloid": d["headline_html"]=hl_html(d)
     out=d["out"]
     if out.endswith(".mp4"):
+        png=out[:-4]+".png"
+        await pg.set_content(page(d)); await pg.wait_for_timeout(150)
+        await pg.screenshot(path=png,type="png")   # finished card: the still, and the video's opening frame
         d["_anim"]="anim"; await pg.set_content(page(d)); await pg.wait_for_timeout(200)
-        fps=24; dur=d.get("seconds",8); tmp=tempfile.mkdtemp()
+        fps=24; dur=d.get("seconds",8); hold=d.get("hold",1.5); fade=0.3; tmp=tempfile.mkdtemp()
         for f in range(int(fps*dur)):
             t=f*1000/fps
             await pg.evaluate("t=>{for(const a of document.getAnimations()){a.pause();a.currentTime=t}}",t)
             await pg.screenshot(path=f"{tmp}/f{f:04d}.png",type="png")
-        subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(fps),"-i",f"{tmp}/f%04d.png","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-shortest","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","64k","-movflags","+faststart",out],check=True)
+        # open on the finished card (so previews always show words), fade into the animation, end on the finished card
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-loop","1","-framerate",str(fps),"-t",str(hold),"-i",png,"-framerate",str(fps),"-i",f"{tmp}/f%04d.png","-f","lavfi","-i","anullsrc=r=44100:cl=stereo",
+            "-filter_complex",f"[0:v]format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][b]xfade=transition=fade:duration={fade}:offset={hold-fade}[v]",
+            "-map","[v]","-map","2:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","64k","-movflags","+faststart",out],check=True)
         subprocess.run(["rm","-rf",tmp])
         d["_anim"]=""
-        png=out[:-4]+".png"
-    else:
-        png=out
+        return
     await pg.set_content(page(d)); await pg.wait_for_timeout(150)
-    await pg.screenshot(path=png,type="png")
+    await pg.screenshot(path=out,type="png")
 async def main():
     items=json.load(open(sys.argv[1]))
     async with async_playwright() as p:
