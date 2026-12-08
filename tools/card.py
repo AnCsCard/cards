@@ -66,6 +66,26 @@ GAME_CSS="""
 .gm .opt.b .l{background:#D1191F;color:#fff}
 .gm .opt .h{font:400 70px/1.02 'Anton';text-transform:uppercase;text-wrap:balance}
 """
+PLAY_CSS="""
+.pl .ttl{position:relative;margin-top:64px;font:400 128px/0.95 'Anton';text-transform:uppercase}
+.pl .ttl em{font-style:normal;color:#D1191F}
+.pl .sub{position:relative;margin-top:14px;font:italic 600 38px 'Lora'}
+.pl .pr{position:relative;margin-top:60px;font:400 100px/1.02 'Anton';text-transform:uppercase;text-wrap:balance}
+.pl .pr.soft{font:600 64px/1.2 'Lora';text-transform:none}
+.pl .opts{position:relative;margin-top:56px;display:grid;gap:40px}
+.pl .opt{display:flex;gap:30px;align-items:center;border:6px solid #111;background:#fff;padding:40px 34px;box-shadow:12px 12px 0 #111}
+.pl .opt .l{flex:none;min-width:116px;height:116px;padding:0 16px;display:flex;align-items:center;justify-content:center;font:400 70px/1 'Anton';background:#FFD400;border:4px solid #111}
+.pl .opt:nth-child(2) .l{background:#D1191F;color:#fff}.pl .opt:nth-child(3) .l{background:#111;color:#fff}
+.pl .opt .h{font:400 64px/1.04 'Anton';text-transform:uppercase;text-wrap:balance}
+.tb.pl{padding:0}.tb.pl .in{padding:0 60px}
+.pl .pr+.opts{margin-top:56px}
+.pl.few .pr{font-size:118px}
+.np.pl.hasopt .ttl{font-size:96px;margin-top:36px}.np.pl.hasopt .sub{font-size:30px}
+.np.pl.hasopt .pr{font-size:70px;margin-top:30px}
+.np.pl.hasopt .opts{margin-top:34px;gap:26px}.np.pl.hasopt .opt{padding:22px 28px;box-shadow:9px 9px 0 #111}
+.np.pl.hasopt .opt .l{min-width:88px;height:88px;font-size:54px}.np.pl.hasopt .opt .h{font-size:48px}
+.pl.long .pr{font-size:82px}
+"""
 ED_CSS="""
 .ed .strip span:first-child{color:#8E2A1B}
 .ed .list{position:relative;margin-top:30px;display:grid;gap:26px}
@@ -100,6 +120,15 @@ def page(d):
     e=html.escape; bg,ink,mu,ac,svg=THEMES[d.get("theme","coffee")]
     if d["kind"]=="game":
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{GAME_CSS}{ANIM_CSS}</style></head><body><div class="tb gm {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world&#8217;s most believable tabloid*</small></div><div class="q a1">Real or <em>Unbound?</em></div><div class="sub a1">One is true. One we made up. You decide.</div><div class="opts"><div class="opt a2"><div class="l">A</div><div class="h">{e(d["a"])}</div></div><div class="opt b a6"><div class="l">B</div><div class="h">{e(d["b"])}</div></div></div><div class="tfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">*Answer tonight. Reply A or B.</span></div></div></body></html>'
+    if d["kind"]=="play":
+        opts=''.join(f'<div class="opt"><div class="l">{e(o["l"])}</div><div class="h">{e(o["t"])}</div></div>' for o in d.get("options",[]))
+        opts=f'<div class="opts a6">{opts}</div>' if opts else ''
+        pr=f'<div class="pr {"soft" if d.get("soft") else ""} a2">{e(d["prompt"])}</div>'
+        title=e(d["title"]).replace("[","<em>").replace("]","</em>")
+        xc=("hasopt " if d.get("options") else "")+("long " if len(d["prompt"])>48 else "")
+        if d.get("look")=="oddity":
+            return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{PLAY_CSS}{ANIM_CSS}</style></head><body><div class="tb pl {xc}{d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world&#8217;s most believable tabloid*</small></div><div class="in"><div class="ttl a1">{title}</div><div class="sub a1">{e(d.get("sub",""))}</div>{pr}{opts}</div><div class="tfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">*{e(d["cta"])}</span></div></div></body></html>'
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{TAB_CSS}{PLAY_CSS}{ANIM_CSS}</style></head><body><div class="np pl {xc}{d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d.get("date",""))}</span><span>Reader participation section</span></div><div class="ttl a1">{title}</div><div class="sub a1">{e(d.get("sub",""))}</div>{pr}{opts}<div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">{e(d["cta"])}</span></div></div></body></html>'
     if d["kind"]=="edition":
         items=''.join(f'<div class="it i{i+1}"><div class="k">{e(x.get("kicker",""))}</div><div class="h">{e(x["headline"])}</div><div class="t">{e(x["take"])}</div></div>' for i,x in enumerate(d["items"][:5]))
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ED_CSS}{ANIM_CSS}</style></head><body><div class="np ed {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>Sunday Edition</span><span>{e(d["date"])}</span></div><div class="list">{items}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">The week, in case you were napping</span></div></div></body></html>'
