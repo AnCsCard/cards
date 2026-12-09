@@ -176,7 +176,10 @@ CSS="""*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow
 .joke{margin-top:54px;font:500 44px/1.3 'Inter';color:var(--mu);white-space:pre-line;position:relative}
 .foot{position:absolute;left:100px;bottom:92px;font:600 30px 'Inter';color:var(--ink);opacity:.62}
 .foot b{font:800 30px 'Inter';margin-right:6px}
-.src{position:absolute;left:100px;right:100px;bottom:150px;font:500 26px 'Inter';color:var(--mu)}"""
+.src{position:absolute;left:100px;right:100px;bottom:150px;font:500 26px 'Inter';color:var(--mu)}
+.c .pic{margin:0 0 40px;width:100%}.c .pic img{width:100%;height:340px;border:none;border-radius:0;box-shadow:0 10px 30px rgba(0,0,0,.3)}.c .pic .cr{display:none}
+.c.cl .fact{font-size:56px}.c.cl .joke{margin-top:34px;font-size:38px}
+.tb .photo .pic{position:absolute;inset:0;margin:0}.tb .photo .pic img{width:100%;height:100%;object-fit:cover;border:none;filter:grayscale(1) contrast(1.3)}.tb .photo .pic .cr{display:none}"""
 def photo_html(d):
     """Optional real photo on a news card: d['photo'] = local image path, d['credit'] = credit line (public-domain or free-to-use images only)."""
     if not d.get("photo"): return ""
@@ -220,7 +223,7 @@ def page(d):
     foot='<div class="foot"><b>X</b> @unbridldUnbound</div>'
     if d["kind"]=="tabloid":
         burst='<svg viewBox="0 0 100 100" style="position:absolute;inset:0"><polygon fill="#FFD400" stroke="#111" stroke-width="1.5" points="'+' '.join(f"{50+(48 if i%2==0 else 34)*__import__('math').cos(i*3.14159/12):.1f},{50+(48 if i%2==0 else 34)*__import__('math').sin(i*3.14159/12):.1f}" for i in range(24))+'"/></svg>'
-        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{ANIM_CSS}</style></head><body><div class="tb {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world’s most believable tabloid*</small></div><div class="burst a4">{burst}<span>{e(d.get("burst","TRUE!"))}</span></div><div class="hl a2">{d["headline_html"]}</div><div class="row"><div class="a3"><div class="photo"><div class="em">{e(d["emoji"])}</div></div><div class="cap">{e(d.get("caption","Photo: an artist’s best guess"))}</div></div><div class="body a5"><b>{e(d["fact"])}</b><p>{e(d["joke"])}</p></div></div><div class="tfoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">*It’s true. Source: {e(d["source"])}</span></div></div></body></html>'
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{TAB_CSS}{ANIM_CSS}</style></head><body><div class="tb {d.get("_anim","")}"><div class="band a1"><h1>Oddity Unbound</h1><small>The world’s most believable tabloid*</small></div><div class="burst a4">{burst}<span>{e(d.get("burst","TRUE!"))}</span></div><div class="hl a2">{d["headline_html"]}</div><div class="row"><div class="a3"><div class="photo">{photo_html(d).replace("pic a3","pic") if d.get("photo") else '<div class="em">'+e(d.get("emoji",""))+'</div>'}</div><div class="cap">{e(d.get("caption","Photo: an artist’s best guess"))}</div></div><div class="body a5"><b>{e(d["fact"])}</b><p>{e(d["joke"])}</p></div></div><div class="tfoot a1"><span><b>X</b> @unbridldUnbound</span><span class="s">*It’s true. Source: {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="news":
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ANIM_CSS}</style></head><body><div class="np {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>{e(d["date"])}</span><span>Late edition, as usual</span></div><div class="kick a2">{e(d.get("kicker","Today"))}</div><div class="hl a2{' ph' if d.get('photo') else ''}{' hb' if d.get('body') else ''}">{e(d["headline"])}</div>{photo_html(d)}{('<div class="body a3'+(' ph' if d.get('photo') else '')+'">'+e(d['body'])+'</div>') if d.get('body') else ''}<div class="rule a3"></div><div class="take a3{' ph' if d.get('photo') else ''}">{e(d["take"])}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">Reported by {e(d["source"])}</span></div></div></body></html>'
     if d["kind"]=="life":
@@ -231,8 +234,8 @@ def page(d):
         st=lambda i:'' if i==len(paras)-1 or len(paras)==1 else ' style="font-size:.8em;font-weight:500;opacity:.82"'
         inner=f'<div class="life" style="font-size:{fs}px">'+''.join(f'<p class="{cls(i)}"{st(i)}>{e(x)}</p>' for i,x in enumerate(paras))+'</div>'
     else:
-        inner=f'<div class="tag a1">Strange but true</div><div class="fact a2">{e(d["fact"])}</div><div class="joke a3">{e(d["joke"])}</div><div class="src">Source: {e(d["source"])}</div>'
-    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{ANIM_CSS}</style></head><body><div class="c {d.get("_anim","")}" style="--bg:{bg};--ink:{ink};--mu:{mu};--ac:{ac}"><svg class="m" viewBox="0 0 1080 1350">{svg}</svg>{inner}{foot}</div></body></html>'
+        inner=f'<div class="tag a1">Strange but true</div>{photo_html(d).replace("pic a3","pic a1")}<div class="fact a2">{e(d["fact"])}</div><div class="joke a3">{e(d["joke"])}</div><div class="src">Source: {e(d["source"])}</div>'
+    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{ANIM_CSS}</style></head><body><div class="c{' cl' if d.get('photo') and d['kind']!='life' else ''} {d.get("_anim","")}" style="--bg:{bg};--ink:{ink};--mu:{mu};--ac:{ac}"><svg class="m" viewBox="0 0 1080 1350">{svg}</svg>{inner}{foot}</div></body></html>'
 import subprocess, os, tempfile, re
 def hl_html(d):
     import html as H
@@ -267,7 +270,7 @@ async def render(pg,d):
         if clip and box:
             x,y,w,h=box; base=out[:-4]+"_base.mp4"; os.replace(out,base)
             subprocess.run(["ffmpeg","-y","-loglevel","error","-i",base,"-stream_loop","-1","-ss",str(d.get("clip_start",0)),"-i",clip,
-                "-filter_complex",f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps=24[c];[0:v][c]overlay={x}:{y}:shortest=1[v]",
+                "-filter_complex",f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps=24{',hue=s=0,eq=contrast=1.3' if d['kind']=='tabloid' else ''}[c];[0:v][c]overlay={x}:{y}:shortest=1[v]",
                 "-map","[v]","-map","0:a","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","copy","-movflags","+faststart",out],check=True)
             os.remove(base)
         d["_anim"]=""
