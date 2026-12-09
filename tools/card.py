@@ -240,9 +240,16 @@ def hl_html(d):
 async def render(pg,d):
     if d["kind"]=="tabloid": d["headline_html"]=hl_html(d)
     out=d["out"]
+    clip=d.get("clip"); box=None
+    if clip:   # a free-to-use video clip (e.g. NASA) plays inside the photo slot
+        fr=tempfile.mktemp(suffix=".jpg")
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(d.get("clip_start",0)),"-i",clip,"-frames:v","1",fr],check=True)
+        d["photo"]=fr
     if out.endswith(".mp4"):
         png=out[:-4]+".png"
         await pg.set_content(page(d)); await pg.wait_for_timeout(150)
+        if clip:
+            box=await pg.evaluate("()=>{const r=document.querySelector('.pic img').getBoundingClientRect();return [Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)]}")
         await pg.screenshot(path=png,type="png")   # finished card: the still, and the video's opening frame
         d["_anim"]="anim"; await pg.set_content(page(d)); await pg.wait_for_timeout(200)
         fps=24; dur=d.get("seconds",8); hold=d.get("hold",1.5); fade=0.3; tmp=tempfile.mkdtemp()
@@ -255,6 +262,12 @@ async def render(pg,d):
             "-filter_complex",f"[0:v]format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration={d.get('read_hold', 10 if d['kind'] in ('news','alert','ask','edition','tabloid') else 5)}[b];[a][b]xfade=transition=fade:duration={fade}:offset={hold-fade}[v]",
             "-map","[v]","-map","2:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","64k","-movflags","+faststart",out],check=True)
         subprocess.run(["rm","-rf",tmp])
+        if clip and box:
+            x,y,w,h=box; base=out[:-4]+"_base.mp4"; os.replace(out,base)
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-i",base,"-stream_loop","-1","-ss",str(d.get("clip_start",0)),"-i",clip,
+                "-filter_complex",f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps=24[c];[0:v][c]overlay={x}:{y}:shortest=1[v]",
+                "-map","[v]","-map","0:a","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","copy","-movflags","+faststart",out],check=True)
+            os.remove(base)
         d["_anim"]=""
         return
     await pg.set_content(page(d)); await pg.wait_for_timeout(150)
