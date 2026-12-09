@@ -252,7 +252,7 @@ async def render(pg,d):
             await pg.screenshot(path=f"{tmp}/f{f:04d}.png",type="png")
         # open on the finished card (so previews always show words), fade into the animation, end on the finished card
         subprocess.run(["ffmpeg","-y","-loglevel","error","-loop","1","-framerate",str(fps),"-t",str(hold),"-i",png,"-framerate",str(fps),"-i",f"{tmp}/f%04d.png","-f","lavfi","-i","anullsrc=r=44100:cl=stereo",
-            "-filter_complex",f"[0:v]format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][b]xfade=transition=fade:duration={fade}:offset={hold-fade}[v]",
+            "-filter_complex",f"[0:v]format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration={d.get('read_hold', 10 if d['kind'] in ('news','alert','ask','edition','tabloid') else 5)}[b];[a][b]xfade=transition=fade:duration={fade}:offset={hold-fade}[v]",
             "-map","[v]","-map","2:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","64k","-movflags","+faststart",out],check=True)
         subprocess.run(["rm","-rf",tmp])
         d["_anim"]=""
