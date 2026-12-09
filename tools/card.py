@@ -135,6 +135,22 @@ AQ_CSS="""
 .aq .afoot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid currentColor;padding-top:16px;font:700 28px 'Inter';opacity:.8}
 .aq .afoot .s{font:500 21px 'Inter';max-width:560px;text-align:right}
 """
+AL_CSS="""
+.al{width:1080px;height:1350px;position:relative;overflow:hidden;padding:0 80px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 20% 0%,#5A0C12 0,#24070A 55%,#120406 100%);color:#fff;font-family:'Inter'}
+.al .bar{position:absolute;left:0;right:0;top:0;height:120px;background:#D7141E;display:flex;align-items:center;gap:22px;padding:0 80px;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.al .bar b{font:400 64px/1 'Archivo Black';letter-spacing:3px}
+.al .bar .dot{width:30px;height:30px;border-radius:50%;background:#fff;animation:pulse 1s ease-in-out infinite}
+.al .bar span{margin-left:auto;font:800 26px 'Inter';letter-spacing:4px;opacity:.9}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.7)}}
+.al .src0{font:800 26px 'Inter';letter-spacing:4px;color:#FF6B72;text-transform:uppercase}
+.al .h{margin-top:26px;font:800 82px/1.08 'Inter';letter-spacing:-1.5px;text-wrap:balance}
+.al .dev{margin-top:54px;border-left:8px solid #D7141E;padding:6px 0 6px 30px}
+.al .dev .k{font:800 26px 'Inter';letter-spacing:4px;color:#FF6B72;text-transform:uppercase}
+.al .dev p{margin-top:12px;font:500 46px/1.25 'Inter';color:#F4DADB;white-space:pre-line}
+.al .ticker{position:absolute;left:0;right:0;bottom:120px;height:64px;background:#fff;color:#120406;overflow:hidden;display:flex;align-items:center}
+.al .ticker .t{white-space:nowrap;font:800 28px 'Inter';letter-spacing:1px;padding-left:40px}
+.al .afoot{position:absolute;left:80px;right:80px;bottom:44px;display:flex;justify-content:space-between;font:700 28px 'Inter';opacity:.8}
+"""
 ANIM_CSS="""
 @keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes slam{0%{opacity:0;transform:scale(1.35)}60%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
@@ -180,6 +196,9 @@ def page(d):
     if d["kind"]=="edition":
         items=''.join(f'<div class="it i{i+1}"><div class="k">{e(x.get("kicker",""))}</div><div class="h">{e(x["headline"])}</div><div class="t">{e(x["take"])}</div></div>' for i,x in enumerate(d["items"][:5]))
         return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{NEWS_CSS}{ED_CSS}{ANIM_CSS}</style></head><body><div class="np ed {d.get("_anim","")}"><div class="mast a1"><h1>The Unbridled Times</h1><div class="motto">All the news I got out of bed for</div></div><div class="strip a1"><span>Sunday Edition</span><span>{e(d["date"])}</span></div><div class="list">{items}</div><div class="nfoot a5"><span><b>X</b> @unbridldUnbound</span><span class="s">The week, in case you were napping</span></div></div></body></html>'
+    if d["kind"]=="alert":
+        tick=e(d.get("ticker","MORE AT 11  •  NOBODY ASKED  •  SHE IS FINE  •  PROBABLY  •  "))*3
+        return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{AL_CSS}{ANIM_CSS}</style></head><body><div class="al {d.get("_anim","")}"><div class="bar a1"><div class="dot"></div><b>BREAKING</b><span>UNBOUND ALERT</span></div><div class="src0 a1">{e(d.get("label","Live from the couch"))}</div><div class="h a2">{e(d["headline"])}</div><div class="dev a3"><div class="k">Developing</div><p>{e(d["dev"])}</p></div><div class="ticker a1"><div class="t">{tick}</div></div><div class="afoot a1"><span><b>X</b> @unbridldUnbound</span><span>Sources: me</span></div></div></body></html>'
     if d["kind"]=="ask":
         SER={"3am":("radial-gradient(circle at 85% 8%,#2B3A78 0,#141A3A 45%,#0B0F24 100%)","#FFC94A","#141A3A","#FFC94A","#2E3B80","#F4F1FF","#E3E6FA","#AEB6E8","3 A.M. QUESTIONS","Asked instead of sleeping","stars"),
              "friend":("linear-gradient(160deg,#FFE3EC 0,#FFD0DE 100%)","#2B1630","#FFE3EC","#C2185B","#2B1630","#2B1630","#4A2D4F","#8A5A78","ASKING FOR A FRIEND","The friend is me","hearts"),
