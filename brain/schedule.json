@@ -1,0 +1,3178 @@
+{
+ "channelId": "6b1792cb5ead0a865d52ef2f",
+ "organizationId": "6b1791571a88c11bec64d765",
+ "posts": [
+  {
+   "day": 26,
+   "date": "2027-01-07",
+   "dueAt": "2027-01-07T16:30:00-05:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) ETKLET\n2) OATTSRE\n3) SUAPTLA\n\nThe room I visit most, mostly for snacks.",
+   "reply": "Answer to yesterday's brain test:\n\n14.\n\nCount each size: 9 + 4 + 1 = 14. The big ones are the ones everyone forgets."
+  },
+  {
+   "day": 27,
+   "date": "2027-01-08",
+   "dueAt": "2027-01-08T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nYour eyes will skip right past it. Mine did.",
+   "reply": "Answer to yesterday's brain test:\n\nKETTLE, TOASTER, SPATULA.\n\nThe theme: kitchen.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-05.png",
+   "assetId": "6b1ce67476dbfb0a59790f21",
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 28,
+   "date": "2027-01-09",
+   "dueAt": "2027-01-09T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 300 words a minute. Question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, word 1: WHITE in white.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-03-300wpm.mp4",
+   "assetId": "6b1ce6743e9f476b1afb7f54",
+   "altText": "Speed reading test video, 300 words a minute, with a question at the end."
+  },
+  {
+   "day": 29,
+   "date": "2027-01-10",
+   "dueAt": "2027-01-10T16:30:00-05:00",
+   "kind": "calendar",
+   "text": "If today is Wednesday, what day of the week is it 100 days from now?\n\nNo counting on your fingers. Okay, fine.",
+   "reply": "Answer to yesterday's brain test:\n\nHis neighbour's dog.\n\nThe question was: What woke Leo up?"
+  },
+  {
+   "day": 30,
+   "date": "2027-01-11",
+   "dueAt": "2027-01-11T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Four people in line for coffee. Work out the order.\n\nBen is somewhere ahead of Ana.\nCam is right behind Dee.\nAna isn't last.\nDee isn't first.\n\nI'm not in the line. I'm at home, judging.\n\nFirst to last?",
+   "reply": "Answer to yesterday's brain test:\n\nFriday.\n\n100 days is 14 weeks and 2 days. Whole weeks don't change the day, so just count 2 forward from Wednesday."
+  },
+  {
+   "day": 31,
+   "date": "2027-01-12",
+   "dueAt": "2027-01-12T16:30:00-05:00",
+   "kind": "cube",
+   "text": "A big cube is painted on every side, then cut into 64 equal little cubes (4 x 4 x 4).\n\nHow many little cubes have no paint at all?\n\nI'd just buy a new cube.",
+   "reply": "Answer to yesterday's brain test:\n\nBen, Ana, Dee, Cam.\n\nIf Dee were second, Ana would have to be first or last, and neither works. So Dee is third, Cam is fourth, and Ben beats Ana to the front."
+  },
+  {
+   "day": 32,
+   "date": "2027-01-13",
+   "dueAt": "2027-01-13T16:30:00-05:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn COLD into WARM, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 6 steps?\n\nJust like my coffee, but in the wrong direction.",
+   "reply": "Answer to yesterday's brain test:\n\n8.\n\nOnly the inside 2x2x2 block stays clean: 8."
+  },
+  {
+   "day": 33,
+   "date": "2027-01-14",
+   "dueAt": "2027-01-14T16:30:00-05:00",
+   "kind": "rate",
+   "text": "If 3 people make 3 coffees in 3 minutes, how long do 100 people take to make 100 coffees?\n\nAssume nobody gets distracted. Unrealistic, I know.",
+   "reply": "Answer to yesterday's brain test:\n\nCOLD, GOLD, GOOD, WOOD, WORD, WARD, WARM.\n\nOther routes work too, as long as every step is a real word."
+  },
+  {
+   "day": 34,
+   "date": "2027-01-15",
+   "dueAt": "2027-01-15T16:30:00-05:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nB, D, F, H, J, ?\n\nWarm-up. Coffee optional.",
+   "reply": "Answer to yesterday's brain test:\n\n3 minutes.\n\nEach person makes one coffee in 3 minutes. 100 people, 100 coffees, same 3 minutes."
+  },
+  {
+   "day": 35,
+   "date": "2027-01-16",
+   "dueAt": "2027-01-16T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PINK written in blue ink?\n\nNot the colour. Not the word. Both.",
+   "reply": "Answer to yesterday's brain test:\n\nL.\n\nEvery second letter.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-06.png",
+   "assetId": "6b1ce6743e9f476b1afb7f55",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PINK written in blue ink?"
+  },
+  {
+   "day": 36,
+   "date": "2027-01-17",
+   "dueAt": "2027-01-17T16:30:00-05:00",
+   "kind": "age",
+   "text": "My laptop is five times as old as my phone.\n\nIn 3 years, it'll be three times as old.\n\nHow old is my laptop right now?\n\nBoth are slower than they used to be. So am I.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 3 word 3, row 4 word 2."
+  },
+  {
+   "day": 37,
+   "date": "2027-01-18",
+   "dueAt": "2027-01-18T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"d\" hiding among the \"b\"s. Find it. Reply with the row and column.\n\nYour eyes will glide right over it.",
+   "reply": "Answer to yesterday's brain test:\n\n15 years.\n\nMy phone is 3. Now: 15 = 5 x 3. In 3: 18 = 3 x 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-03.png",
+   "assetId": "6b1ce6d176dbfb0a59790f5b",
+   "altText": "A grid of the character b with one d hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 38,
+   "date": "2027-01-19",
+   "dueAt": "2027-01-19T16:30:00-05:00",
+   "kind": "riddle",
+   "text": "A riddle for your coffee break.\n\nI start and end every toast.\nI'm twice in a tent and three times in your attitude.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, column 3."
+  },
+  {
+   "day": 39,
+   "date": "2027-01-20",
+   "dueAt": "2027-01-20T16:30:00-05:00",
+   "kind": "comb",
+   "text": "Eight people at a party. Everyone shakes hands with everyone else once.\n\nHow many handshakes?\n\nI'd have left after the first one.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter T."
+  },
+  {
+   "day": 40,
+   "date": "2027-01-21",
+   "dueAt": "2027-01-21T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 4, 9, 16, 25, 36, ?\n\nIf this felt easy, the next one won't.",
+   "reply": "Answer to yesterday's brain test:\n\n28.\n\n8 people each shake 7 hands: 56. Every handshake got counted twice, so 56 / 2 = 28."
+  },
+  {
+   "day": 41,
+   "date": "2027-01-22",
+   "dueAt": "2027-01-22T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nEasy, right? Count again.",
+   "reply": "Answer to yesterday's brain test:\n\n49.\n\nSquare numbers: 1x1, 2x2, 3x3 and so on. 7x7 = 49.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-07.png",
+   "assetId": "6b1ce6bcf4ef398d55b6d23c",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 42,
+   "date": "2027-01-23",
+   "dueAt": "2027-01-23T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 300 words a minute. Read it, then answer the question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nPINK in row 1, WHITE in row 1.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-04-300wpm.mp4",
+   "assetId": "6b1ce6d29ac329252be3ffcf",
+   "altText": "Speed reading test video, 300 words a minute, with a question at the end."
+  },
+  {
+   "day": 43,
+   "date": "2027-01-24",
+   "dueAt": "2027-01-24T16:30:00-05:00",
+   "kind": "hand",
+   "text": "What letter comes next?\n\nZ, O, T, T, F, F, S, S, E, ?\n\nYou've known the answer since kindergarten. You've just never seen it written like this.",
+   "reply": "Answer to yesterday's brain test:\n\nThe pumpkin soup. (She got lemon cake.)\n\nThe question was: What did Priya order?"
+  },
+  {
+   "day": 44,
+   "date": "2027-01-25",
+   "dueAt": "2027-01-25T16:30:00-05:00",
+   "kind": "weigh",
+   "text": "27 identical mugs. One is slightly heavier.\n\nYou have a balance scale. What's the fewest weighings that always finds the heavy one?\n\nNo guessing. No luck.",
+   "reply": "Answer to yesterday's brain test:\n\nN.\n\nZero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine."
+  },
+  {
+   "day": 45,
+   "date": "2027-01-26",
+   "dueAt": "2027-01-26T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"q\" hiding among the \"p\"s. Find it. Reply with the row and column.\n\nEasy mode. Enjoy it while it lasts.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nSplit them into three groups and weigh two. Either side drops, or the heavy one is in the group you left off. Each weighing cuts the field to a third. 3^3 = 27, which covers 27.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-04.png",
+   "assetId": "6b1ce6d33f1677d0c95e74de",
+   "altText": "A grid of the character p with one q hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 46,
+   "date": "2027-01-27",
+   "dueAt": "2027-01-27T16:30:00-05:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) CLD CFF\n2) WRM BLNKT\n3) PN TBS\n\nAll three are on my mind right now.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 6, column 7."
+  },
+  {
+   "day": 47,
+   "date": "2027-01-28",
+   "dueAt": "2027-01-28T16:30:00-05:00",
+   "kind": "order",
+   "text": "Four friends finished a 5K. Work out the order.\n\nCy is neither first nor last.\nOz is neither first nor last.\nIvy is right behind Cy.\n\nFirst to last?\n\nI didn't run. I held the coats. Someone has to.",
+   "reply": "Answer to yesterday's brain test:\n\nCOLD COFFEE, WARM BLANKET, OPEN TABS."
+  },
+  {
+   "day": 48,
+   "date": "2027-01-29",
+   "dueAt": "2027-01-29T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nOut loud counts. Whispering counts. Mumbling into your coffee counts.",
+   "reply": "Answer to yesterday's brain test:\n\nMax, Oz, Cy, Ivy.\n\nEvery clue fits that order, and no other order fits them all.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-08.png",
+   "assetId": "6b1ce6d43e9f476b1afb7f9c",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 49,
+   "date": "2027-01-30",
+   "dueAt": "2027-01-30T16:30:00-05:00",
+   "kind": "jugs",
+   "text": "You have a 4-litre jug and a 9-litre jug. No markings. A tap.\n\nMeasure exactly 6 litres.\n\nI wanted a cup of tea, not homework.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: green, white, orange\nRow 2: orange, orange, white\nRow 3: green, green, white\nRow 4: orange, white, orange"
+  },
+  {
+   "day": 50,
+   "date": "2027-01-31",
+   "dueAt": "2027-01-31T16:30:00-05:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nBED ___\nBATH ___\nCLASS ___\n\nEasier than it looks. Or harder. One of those.",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 9. Pour the 9 into the 4. Empty the 4. Pour the 9 into the 4. Empty the 4. Pour the 9 into the 4. Fill the 9. Pour the 9 into the 4. Now one jug holds 6."
+  },
+  {
+   "day": 51,
+   "date": "2027-02-01",
+   "dueAt": "2027-02-01T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Hard one. Read it slowly. Then read it again with coffee.\n\nWhen the day after tomorrow is yesterday, today will be as far from Sunday as today was from Sunday when the day before yesterday was tomorrow.\n\nWhat day is it?",
+   "reply": "Answer to yesterday's brain test:\n\nROOM.\n\nBEDROOM, BATHROOM, CLASSROOM."
+  },
+  {
+   "day": 52,
+   "date": "2027-02-02",
+   "dueAt": "2027-02-02T16:30:00-05:00",
+   "kind": "speed",
+   "text": "I walk to the café at 3 km/h and walk home at 6 km/h.\n\nWhat's my average speed for the whole trip?\n\nIt's not 4.5. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nSunday. Today, as it happens.\n\nThe first day it describes is three days from now. The second is three days ago. Those are the same distance from Sunday only if today is Sunday."
+  },
+  {
+   "day": 53,
+   "date": "2027-02-03",
+   "dueAt": "2027-02-03T16:30:00-05:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) NIEMTTS\n2) SACRF\n3) LZRDBZIA\n\nCanadian survival kit, scrambled.",
+   "reply": "Answer to yesterday's brain test:\n\n4 km/h.\n\nSay it's 6 km each way. There takes 2 hours, back takes 1. That's 12 km in 3 hours: 4 km/h."
+  },
+  {
+   "day": 54,
+   "date": "2027-02-04",
+   "dueAt": "2027-02-04T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"N\" hiding among the \"M\"s. Find it. Reply with the row and column.\n\nSquint if you need to. I did.",
+   "reply": "Answer to yesterday's brain test:\n\nMITTENS, SCARF, BLIZZARD.\n\nThe theme: winter.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-05.png",
+   "assetId": "6b1ce6d497a6dc17e9dc7d1f",
+   "altText": "A grid of the character M with one N hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 55,
+   "date": "2027-02-05",
+   "dueAt": "2027-02-05T16:30:00-05:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nIf you said the obvious number, look again.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, column 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-02.png",
+   "assetId": "6b1ce6d53f1677d0c95e74e0",
+   "altText": "A 2 by 2 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 56,
+   "date": "2027-02-06",
+   "dueAt": "2027-02-06T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nCount carefully. Your brain will try to read the words instead.",
+   "reply": "Answer to yesterday's brain test:\n\n9.\n\nPick any two of the 3 vertical lines and any two of the 3 horizontal lines: 3 x 3 = 9.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-09.png",
+   "assetId": "6b1ce6d676dbfb0a59790f60",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 57,
+   "date": "2027-02-07",
+   "dueAt": "2027-02-07T16:30:00-05:00",
+   "kind": "calendar",
+   "text": "If today is Saturday, what day of the week is it 1,000 days from now?\n\nA thousand days. That's a lot of naps.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nYELLOW in row 4, PURPLE in row 4."
+  },
+  {
+   "day": 58,
+   "date": "2027-02-08",
+   "dueAt": "2027-02-08T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "325 words a minute. Can you keep up? There's a question at the end.\n\nKeep your eyes on the red letter.",
+   "reply": "Answer to yesterday's brain test:\n\nFriday.\n\n1,000 days is 142 weeks and 6 days. Whole weeks don't change the day, so just count 6 forward from Saturday.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-05-325wpm.mp4",
+   "assetId": "6b1ce6d70ecf221fa3045098",
+   "altText": "Speed reading test video, 325 words a minute, with a question at the end."
+  },
+  {
+   "day": 59,
+   "date": "2027-02-09",
+   "dueAt": "2027-02-09T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PURPLE written in pink ink?\n\nCount once. Count again. Disagree with yourself.",
+   "reply": "Answer to yesterday's brain test:\n\nGerald.\n\nThe question was: What is the cactus called?",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-10.png",
+   "assetId": "6b1ce6d89cca0161171252c8",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PURPLE written in pink ink?"
+  },
+  {
+   "day": 60,
+   "date": "2027-02-10",
+   "dueAt": "2027-02-10T16:30:00-05:00",
+   "kind": "countletter",
+   "text": "How many times does the letter E appear in this line?\n\n\"Reheated coffee tastes like regret and determination.\"\n\nSlowly. It's sneakier than it looks.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 3 word 4, row 4 word 4."
+  },
+  {
+   "day": 61,
+   "date": "2027-02-11",
+   "dueAt": "2027-02-11T16:30:00-05:00",
+   "kind": "riddle",
+   "text": "Riddle time.\n\nI start every snooze and end most excuses.\nThere are five of me in your possessions.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n11.\n\nReheated (3), coffee (2), tastes (1), like (1), regret (2), determination (2)."
+  },
+  {
+   "day": 62,
+   "date": "2027-02-12",
+   "dueAt": "2027-02-12T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n2, 5, 11, 23, 47, ?\n\nIt gets out of hand fast. Like my laundry pile.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter S."
+  },
+  {
+   "day": 63,
+   "date": "2027-02-13",
+   "dueAt": "2027-02-13T16:30:00-05:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nFOOT ___\nBASKET ___\nSNOW ___\n\nI got it on the second try. The first try was \"nap\".",
+   "reply": "Answer to yesterday's brain test:\n\n95.\n\nDouble it, then add one. 47 x 2 + 1 = 95."
+  },
+  {
+   "day": 64,
+   "date": "2027-02-14",
+   "dueAt": "2027-02-14T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"B\" hiding among the \"8\"s. Find it. Reply with the row and column.\n\nThis one is evil. I made it. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nBALL.\n\nFOOTBALL, BASKETBALL, SNOWBALL.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-06.png",
+   "assetId": "6b1ce6d8f4ef398d55b6d24e",
+   "altText": "A grid of the character 8 with one B hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 65,
+   "date": "2027-02-15",
+   "dueAt": "2027-02-15T16:30:00-05:00",
+   "kind": "liar",
+   "text": "Someone left the fridge open overnight. Three suspects.\n\nPia: \"Raj and Ana are both lying.\"\nRaj: \"At least one of Pia and Ana is lying.\"\nAna: \"Pia is telling the truth.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nThe milk has opinions about this.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, column 5."
+  },
+  {
+   "day": 66,
+   "date": "2027-02-16",
+   "dueAt": "2027-02-16T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nGo slow and get them all right, or go fast and get them all wrong. Your call.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Raj. Lying: Pia, Ana.\n\nTry it: with that split every statement matches its speaker, and no other split works.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-11.png",
+   "assetId": "6b1ce6d90ecf221fa3045099",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 67,
+   "date": "2027-02-17",
+   "dueAt": "2027-02-17T16:30:00-05:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn CAT into DOG, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 5 steps?\n\nThe great debate, settled one letter at a time.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: pink, orange, purple, pink\nRow 2: yellow, orange, orange, purple\nRow 3: purple, yellow, orange, orange\nRow 4: orange, orange, purple, yellow"
+  },
+  {
+   "day": 68,
+   "date": "2027-02-18",
+   "dueAt": "2027-02-18T16:30:00-05:00",
+   "kind": "clock",
+   "text": "A clock says 9:45.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nQuarter to ten. Think about where the hour hand really is.",
+   "reply": "Answer to yesterday's brain test:\n\nCAT, HAT, HOT, LOT, LOG, DOG.\n\nOther routes work too, as long as every step is a real word."
+  },
+  {
+   "day": 69,
+   "date": "2027-02-19",
+   "dueAt": "2027-02-19T16:30:00-05:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nA, B, D, G, K, ?\n\nEach step a little further. Like my excuses.",
+   "reply": "Answer to yesterday's brain test:\n\n22.5 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 9:45 it's 22.5 degrees past the 9."
+  },
+  {
+   "day": 70,
+   "date": "2027-02-20",
+   "dueAt": "2027-02-20T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 325 words a minute. Question at the end.\n\nNo rewinding. Okay, rewind once.",
+   "reply": "Answer to yesterday's brain test:\n\nP.\n\nThe jumps grow by one: +1, +2, +3, +4, then +5.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-06-325wpm.mp4",
+   "assetId": "6b1ce6daf4ef398d55b6d250",
+   "altText": "Speed reading test video, 325 words a minute, with a question at the end."
+  },
+  {
+   "day": 71,
+   "date": "2027-02-21",
+   "dueAt": "2027-02-21T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Quick one. Don't overthink it. Actually, do.\n\nA coffee and a muffin cost $5.50 together.\nThe coffee costs $4.50 more than the muffin.\n\nHow much is the muffin?\n\nIf your first thought was a dollar, check again.",
+   "reply": "Answer to yesterday's brain test:\n\nA traffic cone.\n\nThe question was: What was the snowman wearing as a hat?"
+  },
+  {
+   "day": 72,
+   "date": "2027-02-22",
+   "dueAt": "2027-02-22T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nYour eyes will skip right past it. Mine did.",
+   "reply": "Answer to yesterday's brain test:\n\n50 cents.\n\nCoffee $5.00, muffin $0.50. That's $4.50 apart and $5.50 together.\n\nA $1 muffin would make the coffee $5.50 and the bill $6.50. Which, to be fair, is what a café would charge.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-12.png",
+   "assetId": "6b1ce6db3e9f476b1afb7fa1",
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 73,
+   "date": "2027-02-23",
+   "dueAt": "2027-02-23T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n0, 3, 8, 15, 24, ?\n\nIt's hiding something you already know.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, word 3: PURPLE in purple."
+  },
+  {
+   "day": 74,
+   "date": "2027-02-24",
+   "dueAt": "2027-02-24T16:30:00-05:00",
+   "kind": "order",
+   "text": "Four roommates woke up at different times. Work out the order.\n\nMax is somewhere ahead of Viv.\nMax is right behind Ivy.\nCam is right behind Viv.\n\nEarliest to latest?\n\nNone of them were me. I was asleep.",
+   "reply": "Answer to yesterday's brain test:\n\n35.\n\nSquare numbers minus one: 1-1, 4-1, 9-1, 16-1, 25-1, then 36-1 = 35."
+  },
+  {
+   "day": 75,
+   "date": "2027-02-25",
+   "dueAt": "2027-02-25T16:30:00-05:00",
+   "kind": "comb",
+   "text": "Five friends each send every other friend one holiday card.\n\nHow many cards in total?\n\nI sent zero. I meant to send five.",
+   "reply": "Answer to yesterday's brain test:\n\nIvy, Max, Viv, Cam.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 76,
+   "date": "2027-02-26",
+   "dueAt": "2027-02-26T16:30:00-05:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n16, 25, 36, 48, 64\n\nEasy one. Warm-up stretch for the brain.",
+   "reply": "Answer to yesterday's brain test:\n\n20.\n\nEach of the 5 sends 4 cards. 5 x 4 = 20. Cards go one way, so no halving this time."
+  },
+  {
+   "day": 77,
+   "date": "2027-02-27",
+   "dueAt": "2027-02-27T16:30:00-05:00",
+   "kind": "age",
+   "text": "My couch is four times as old as my rug.\n\nIn 3 years, it'll be three times as old.\n\nHow old is my couch right now?\n\nThe couch has seen things.",
+   "reply": "Answer to yesterday's brain test:\n\n48.\n\nThe others are square numbers. 48 isn't."
+  },
+  {
+   "day": 78,
+   "date": "2027-02-28",
+   "dueAt": "2027-02-28T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"S\" hiding among the \"5\"s. Find it. Reply with the row and column.\n\nUnder 10 seconds and you have better eyes than me.",
+   "reply": "Answer to yesterday's brain test:\n\n24 years.\n\nMy rug is 6. Now: 24 = 4 x 6. In 3: 27 = 3 x 9.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-07.png",
+   "assetId": "6b1ce6dcf4ef398d55b6d251",
+   "altText": "A grid of the character 5 with one S hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 79,
+   "date": "2027-03-01",
+   "dueAt": "2027-03-01T16:30:00-05:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) HT CHCLT\n2) BBBL BTH\n3) CHRS LST\n\nOne theme: my personality.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 3, column 1."
+  },
+  {
+   "day": 80,
+   "date": "2027-03-02",
+   "dueAt": "2027-03-02T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word RED written in orange ink?\n\nThis one is mean. I'm sorry. Not that sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nHOT CHOCOLATE, BUBBLE BATH, CHORES LIST.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-13.png",
+   "assetId": "6b1ce6dd3e9f476b1afb7fa3",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word RED written in orange ink?"
+  },
+  {
+   "day": 81,
+   "date": "2027-03-03",
+   "dueAt": "2027-03-03T16:30:00-05:00",
+   "kind": "lettermath",
+   "text": "If SOFA = 41 and LAMP = 42, what does BED equal?\n\nBed wins on comfort. Loses on points. Unfair.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nrow 1 word 1, row 1 word 2, row 2 word 2, row 3 word 3."
+  },
+  {
+   "day": 82,
+   "date": "2027-03-04",
+   "dueAt": "2027-03-04T16:30:00-05:00",
+   "kind": "count",
+   "text": "How many squares can you count?\n\nCount the big ones too.",
+   "reply": "Answer to yesterday's brain test:\n\nBED = 11.\n\nEach letter is worth its place in the alphabet, counted A = 1, B = 2, all the way to Z = 26. Add them up.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-03.png",
+   "assetId": "6b1ce6dd76dbfb0a59790f67",
+   "altText": "A 3 by 4 grid of lines. How many squares can you count?"
+  },
+  {
+   "day": 83,
+   "date": "2027-03-05",
+   "dueAt": "2027-03-05T16:30:00-05:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) AKEACNP\n2) TMAEALO\n3) BGLEA\n\nThe most important meal. I usually have it at noon.",
+   "reply": "Answer to yesterday's brain test:\n\n20.\n\nCount each size: 12 + 6 + 2 = 20. The big ones are the ones everyone forgets."
+  },
+  {
+   "day": 84,
+   "date": "2027-03-06",
+   "dueAt": "2027-03-06T16:30:00-05:00",
+   "kind": "hidden",
+   "text": "There's a hidden colour in each sentence. The letters run across the spaces.\n\n1) The cab lacks a seat.\n2) That was a big reenactment.\n3) My dog old? Never.\n\nTook me longer than I'll admit.",
+   "reply": "Answer to yesterday's brain test:\n\nPANCAKE, OATMEAL, BAGEL.\n\nThe theme: breakfast."
+  },
+  {
+   "day": 85,
+   "date": "2027-03-07",
+   "dueAt": "2027-03-07T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nCount carefully. Your brain will try to read the words instead.",
+   "reply": "Answer to yesterday's brain test:\n\nBLACK, GREEN, GOLD.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-14.png",
+   "assetId": "6b1ce6df9ac329252be3ffd5",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 86,
+   "date": "2027-03-08",
+   "dueAt": "2027-03-08T16:30:00-05:00",
+   "kind": "price",
+   "text": "A sandwich and a cookie cost $9.50 together.\nThe sandwich costs $8.50 more than the cookie.\n\nHow much is the cookie?\n\nFirst instinct: wrong. Mine too.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nGREEN in row 2, BLUE in row 3, YELLOW in row 4."
+  },
+  {
+   "day": 87,
+   "date": "2027-03-09",
+   "dueAt": "2027-03-09T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 350 words a minute. Read it, then answer the question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\n$0.50.\n\nThe sandwich is $9.00. That's $8.50 more than $0.50, and together they're $9.50.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-07-350wpm.mp4",
+   "assetId": "6b1ce6e076dbfb0a59790f6a",
+   "altText": "Speed reading test video, 350 words a minute, with a question at the end."
+  },
+  {
+   "day": 88,
+   "date": "2027-03-10",
+   "dueAt": "2027-03-10T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Three anagrams. One theme. The theme of my whole life.\n\n1) LOWLIP\n2) TEBKALN\n3) VUTED\n\nGo.",
+   "reply": "Answer to yesterday's brain test:\n\nEleven.\n\nThe question was: How many items were on Nadia's list?"
+  },
+  {
+   "day": 89,
+   "date": "2027-03-11",
+   "dueAt": "2027-03-11T16:30:00-05:00",
+   "kind": "riddle",
+   "text": "Quick riddle.\n\nI'm twice in a snooze, three times in a motorboat, and the only vowel in cotton.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nPILLOW, BLANKET, DUVET.\n\nThe theme is bed. It always has been."
+  },
+  {
+   "day": 90,
+   "date": "2027-03-12",
+   "dueAt": "2027-03-12T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"G\" hiding among the \"C\"s. Find it. Reply with the row and column.\n\nI found it, lost it, found it again.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter O.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-08.png",
+   "assetId": "6b1ce6e197a6dc17e9dc7d25",
+   "altText": "A grid of the character C with one G hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 91,
+   "date": "2027-03-13",
+   "dueAt": "2027-03-13T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 3, 6, 10, 15, 21, ?\n\nBowling pins know this one.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, column 1."
+  },
+  {
+   "day": 92,
+   "date": "2027-03-14",
+   "dueAt": "2027-03-14T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If today is Monday, what day of the week is it 50 days from now?\n\nFifty days from a Monday. Sounds like a sentence.",
+   "reply": "Answer to yesterday's brain test:\n\n28.\n\nAdd one more each time: +2, +3, +4, +5, +6, then +7."
+  },
+  {
+   "day": 93,
+   "date": "2027-03-15",
+   "dueAt": "2027-03-15T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nIf you said a word instead of a colour, start again. I did. Three times.",
+   "reply": "Answer to yesterday's brain test:\n\nTuesday.\n\n50 days is 7 weeks and 1 day. Whole weeks don't change the day, so just count 1 forward from Monday.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-15.png",
+   "assetId": "6b1ce6e1f4ef398d55b6d255",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 94,
+   "date": "2027-03-16",
+   "dueAt": "2027-03-16T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Look at a clock at 3:15.\n\nWhat's the angle between the hour hand and the minute hand?\n\nIf you said zero, the hour hand would like a word. It's been moving this whole time. Unlike me.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: purple, white, purple, white\nRow 2: purple, white, yellow, purple\nRow 3: yellow, purple, purple, yellow\nRow 4: yellow, purple, yellow, white\nRow 5: yellow, purple, white, white"
+  },
+  {
+   "day": 95,
+   "date": "2027-03-17",
+   "dueAt": "2027-03-17T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"R\" hiding among the \"P\"s. Find it. Reply with the row and column.\n\nYour eyes will glide right over it.",
+   "reply": "Answer to yesterday's brain test:\n\n7.5 degrees.\n\nBy 3:15 the hour hand is a quarter of the way from 3 to 4. Each hour on the clock is 30 degrees, so it sits 7.5 degrees past the minute hand.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-09.png",
+   "assetId": "6b1ce6fa9ac329252be3ffe4",
+   "altText": "A grid of the character P with one R hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 96,
+   "date": "2027-03-18",
+   "dueAt": "2027-03-18T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 4, column 3.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-16.png",
+   "assetId": "6b1ce6fb0ecf221fa30450ac",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 97,
+   "date": "2027-03-19",
+   "dueAt": "2027-03-19T16:30:00-04:00",
+   "kind": "liar",
+   "text": "Somebody finished the coffee and didn't make more. Three suspects.\n\nBen: \"Eli is telling the truth.\"\nEli: \"Exactly one of us is lying.\"\nNia: \"All three of us are lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nA crime, honestly.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nYELLOW in row 1, ORANGE in row 3, WHITE in row 3, WHITE in row 5."
+  },
+  {
+   "day": 98,
+   "date": "2027-03-20",
+   "dueAt": "2027-03-20T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nTEA ___\nCOFFEE ___\nFLOWER ___\n\nSay them out loud. It helps.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Ben, Eli. Lying: Nia.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 99,
+   "date": "2027-03-21",
+   "dueAt": "2027-03-21T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n100, 96, 88, 76, 60, ?\n\nGoing down. Like my energy after lunch.",
+   "reply": "Answer to yesterday's brain test:\n\nPOT.\n\nTEAPOT, COFFEEPOT, FLOWERPOT."
+  },
+  {
+   "day": 100,
+   "date": "2027-03-22",
+   "dueAt": "2027-03-22T16:30:00-04:00",
+   "kind": "jugs",
+   "text": "You have a 3-litre jug and a 7-litre jug. No markings. A tap.\n\nMeasure exactly 5 litres.\n\nWater is free. My patience isn't.",
+   "reply": "Answer to yesterday's brain test:\n\n40.\n\nSubtract 4, 8, 12, 16, then 20."
+  },
+  {
+   "day": 101,
+   "date": "2027-03-23",
+   "dueAt": "2027-03-23T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) FRZN PZZ\n2) SNW BTS\n3) WNTR CT\n\nAll things I've thought about today.",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 7. Pour the 7 into the 3. Empty the 3. Pour the 7 into the 3. Empty the 3. Pour the 7 into the 3. Fill the 7. Pour the 7 into the 3. Now one jug holds 5."
+  },
+  {
+   "day": 102,
+   "date": "2027-03-24",
+   "dueAt": "2027-03-24T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word BLUE written in white ink?\n\nNot the colour. Not the word. Both.",
+   "reply": "Answer to yesterday's brain test:\n\nFROZEN PIZZA, SNOW BOOTS, WINTER COAT.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-17.png",
+   "assetId": "6b1ce6fb9ac329252be3ffe5",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word BLUE written in white ink?"
+  },
+  {
+   "day": 103,
+   "date": "2027-03-25",
+   "dueAt": "2027-03-25T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle. No googling.\n\nI'm the question you ask when the alarm goes off.\nI also end every holiday.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 3 word 2, row 4 word 2."
+  },
+  {
+   "day": 104,
+   "date": "2027-03-26",
+   "dueAt": "2027-03-26T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "350 words a minute. Can you keep up? There's a question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter Y. (Why?)",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-08-350wpm.mp4",
+   "assetId": "6b1ce6fc3f1677d0c95e74f6",
+   "altText": "Speed reading test video, 350 words a minute, with a question at the end."
+  },
+  {
+   "day": 105,
+   "date": "2027-03-27",
+   "dueAt": "2027-03-27T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nM, T, W, T, F, ?\n\nMy favourite letter in this one is the next one.",
+   "reply": "Answer to yesterday's brain test:\n\nThe mystery section.\n\nThe question was: Which section does the cat sleep in?"
+  },
+  {
+   "day": 106,
+   "date": "2027-03-28",
+   "dueAt": "2027-03-28T16:30:00-04:00",
+   "kind": "order",
+   "text": "Five people queued for the last cinnamon bun. Work out the order.\n\nPia is neither first nor last.\nCy is somewhere ahead of Cam.\nCy is right behind Dee.\nViv is right behind Cy.\n\nFirst to last?\n\nOnly one of them got it. I'm still upset.",
+   "reply": "Answer to yesterday's brain test:\n\nS.\n\nDays of the week: Monday to Friday, then Saturday."
+  },
+  {
+   "day": 107,
+   "date": "2027-03-29",
+   "dueAt": "2027-03-29T16:30:00-04:00",
+   "kind": "price",
+   "text": "A candle and a box of matches cost $12.20 together.\nThe candle costs $11.80 more than the box of matches.\n\nHow much is the box of matches?\n\nBig candle energy.",
+   "reply": "Answer to yesterday's brain test:\n\nDee, Cy, Viv, Pia, Cam.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 108,
+   "date": "2027-03-30",
+   "dueAt": "2027-03-30T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nIt's more than you think. It's always more than you think.",
+   "reply": "Answer to yesterday's brain test:\n\n$0.20.\n\nThe candle is $12.00. That's $11.80 more than $0.20, and together they're $12.20.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-04.png",
+   "assetId": "6b1ce6fd9cca0161171252d9",
+   "altText": "A 2 by 3 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 109,
+   "date": "2027-03-31",
+   "dueAt": "2027-03-31T16:30:00-04:00",
+   "kind": "wordprop",
+   "text": "What do these words have in common?\n\nWRONG\nSPONGE\nTRIED\nSPOKE\n\nRead them slowly. Then read them backwards.",
+   "reply": "Answer to yesterday's brain test:\n\n18.\n\nPick any two of the 4 vertical lines and any two of the 3 horizontal lines: 6 x 3 = 18."
+  },
+  {
+   "day": 110,
+   "date": "2027-04-01",
+   "dueAt": "2027-04-01T16:30:00-04:00",
+   "kind": "lettermath",
+   "text": "If SNOW = 71 and COLD = 34, what does MITT equal?\n\nI'd also accept \"cold hands\" as an answer.",
+   "reply": "Answer to yesterday's brain test:\n\nTheir letters run in reverse alphabetical order. W-R-O-N-G. S-P-O-N-G-E. T-R-I-E-D. S-P-O-K-E."
+  },
+  {
+   "day": 111,
+   "date": "2027-04-02",
+   "dueAt": "2027-04-02T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nOut loud counts. Whispering counts. Mumbling into your coffee counts.",
+   "reply": "Answer to yesterday's brain test:\n\nMITT = 62.\n\nEach letter is worth its place in the alphabet, counted A = 1, B = 2, all the way to Z = 26. Add them up.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-18.png",
+   "assetId": "6b1ce6fef4ef398d55b6d269",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 112,
+   "date": "2027-04-03",
+   "dueAt": "2027-04-03T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"v\" hiding among the \"u\"s. Find it. Reply with the row and column.\n\nEasy mode. Enjoy it while it lasts.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: blue, pink, blue, white\nRow 2: white, blue, purple, yellow\nRow 3: yellow, blue, white, blue\nRow 4: purple, blue, purple, purple\nRow 5: yellow, pink, white, pink",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-10.png",
+   "assetId": "6b1ce6ff9ac329252be3ffe8",
+   "altText": "A grid of the character u with one v hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 113,
+   "date": "2027-04-04",
+   "dueAt": "2027-04-04T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Riddle.\n\nI start nothing.\nI end every plan.\nI'm in the middle of dinner.\nI show up three times in nonsense.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, column 6."
+  },
+  {
+   "day": 114,
+   "date": "2027-04-05",
+   "dueAt": "2027-04-05T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter T appear in this line?\n\n\"I meant to tidy the kitchen, but then I sat down instead.\"\n\nCapitals count too.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter N."
+  },
+  {
+   "day": 115,
+   "date": "2027-04-06",
+   "dueAt": "2027-04-06T16:30:00-04:00",
+   "kind": "clock",
+   "text": "A clock says 12:30.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nLunchtime. Not 180. Probably.",
+   "reply": "Answer to yesterday's brain test:\n\n9.\n\nmeant (1), to (1), tidy (1), the (1), kitchen (1), but (1), then (1), sat (1), instead (1)."
+  },
+  {
+   "day": 116,
+   "date": "2027-04-07",
+   "dueAt": "2027-04-07T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) UNHTRDE\n2) DZLZERI\n3) EINHSNUS\n\nLike a Canadian week, but in one post.",
+   "reply": "Answer to yesterday's brain test:\n\n165 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 12:30 it's 15 degrees past the 12."
+  },
+  {
+   "day": 117,
+   "date": "2027-04-08",
+   "dueAt": "2027-04-08T16:30:00-04:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n49, 63, 91, 84, 93\n\n91 looks guilty. It isn't.",
+   "reply": "Answer to yesterday's brain test:\n\nTHUNDER, DRIZZLE, SUNSHINE.\n\nThe theme: weather."
+  },
+  {
+   "day": 118,
+   "date": "2027-04-09",
+   "dueAt": "2027-04-09T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nJust one. It's hiding in plain sight.",
+   "reply": "Answer to yesterday's brain test:\n\n93.\n\nThe others are all in the 7 times table. 93 is 3 x 31.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-19.png",
+   "assetId": "6b1ce6ff97a6dc17e9dc7d32",
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 119,
+   "date": "2027-04-10",
+   "dueAt": "2027-04-10T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Nine identical mugs. One is slightly heavier. (Someone left a spoon of sugar in it. Not me. Probably me.)\n\nYou have a balance scale.\n\nWhat's the fewest weighings that guarantees you find the heavy one?",
+   "reply": "Answer to yesterday's brain test:\n\nRow 2, word 4: BLUE in blue."
+  },
+  {
+   "day": 120,
+   "date": "2027-04-11",
+   "dueAt": "2027-04-11T16:30:00-04:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn LOVE into HATE, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 5 steps?\n\nMy relationship with Mondays, in a few steps.",
+   "reply": "Answer to yesterday's brain test:\n\nTwo.\n\nPut three mugs on each side. If they balance, it's in the three you left off. Either way you're down to three.\n\nThen weigh one against one. The heavier side wins, or if they balance, it's the third."
+  },
+  {
+   "day": 121,
+   "date": "2027-04-12",
+   "dueAt": "2027-04-12T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 375 words a minute. Question at the end.\n\nKeep your eyes on the red letter.",
+   "reply": "Answer to yesterday's brain test:\n\nLOVE, MOVE, MODE, MADE, MATE, HATE.\n\nOther routes work too, as long as every step is a real word.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-09-375wpm.mp4",
+   "assetId": "6b1ce7003e9f476b1afb7fb6",
+   "altText": "Speed reading test video, 375 words a minute, with a question at the end."
+  },
+  {
+   "day": 122,
+   "date": "2027-04-13",
+   "dueAt": "2027-04-13T16:30:00-04:00",
+   "kind": "age",
+   "text": "My cat is four times as old as my goldfish.\n\nIn 4 years, it'll be twice as old.\n\nHow old is my cat right now?\n\nThey don't speak. It's tense.",
+   "reply": "Answer to yesterday's brain test:\n\nHe shovelled snow. (Mine too.)\n\nThe question was: What did the neighbour do this Saturday instead of mowing?"
+  },
+  {
+   "day": 123,
+   "date": "2027-04-14",
+   "dueAt": "2027-04-14T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 8, 27, 64, ?\n\nSquare numbers' bigger, scarier cousin.",
+   "reply": "Answer to yesterday's brain test:\n\n8 years.\n\nMy goldfish is 2. Now: 8 = 4 x 2. In 4: 12 = 2 x 6."
+  },
+  {
+   "day": 124,
+   "date": "2027-04-15",
+   "dueAt": "2027-04-15T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PINK written in orange ink?\n\nNot the colour. Not the word. Both.",
+   "reply": "Answer to yesterday's brain test:\n\n125.\n\nCube numbers: 1x1x1, 2x2x2, 3x3x3, 4x4x4. Then 5x5x5 = 125.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-20.png",
+   "assetId": "6b1ce70197a6dc17e9dc7d36",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PINK written in orange ink?"
+  },
+  {
+   "day": 125,
+   "date": "2027-04-16",
+   "dueAt": "2027-04-16T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nCUP ___\nSIDE ___\nKEY ___\n\nOne word. Three jobs.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nrow 2 word 3, row 5 word 3, row 5 word 4."
+  },
+  {
+   "day": 126,
+   "date": "2027-04-17",
+   "dueAt": "2027-04-17T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"9\" hiding among the \"6\"s. Find it. Reply with the row and column.\n\nSquint if you need to. I did.",
+   "reply": "Answer to yesterday's brain test:\n\nBOARD.\n\nCUPBOARD, SIDEBOARD, KEYBOARD.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-11.png",
+   "assetId": "6b1ce7023f1677d0c95e74fc",
+   "altText": "A grid of the character 6 with one 9 hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 127,
+   "date": "2027-04-18",
+   "dueAt": "2027-04-18T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If today is Friday, what day of the week is it 365 days from now?\n\nOne year later. Think about it.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 10, column 2."
+  },
+  {
+   "day": 128,
+   "date": "2027-04-19",
+   "dueAt": "2027-04-19T16:30:00-04:00",
+   "kind": "liar",
+   "text": "Someone changed the Wi-Fi password. Three suspects.\n\nBo: \"At least one of Fay and Hal is lying.\"\nFay: \"Bo is lying.\"\nHal: \"Bo and Fay are both lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nI just want to scroll in peace.",
+   "reply": "Answer to yesterday's brain test:\n\nSaturday.\n\n365 days is 52 weeks and 1 day. Whole weeks don't change the day, so just count 1 forward from Friday."
+  },
+  {
+   "day": 129,
+   "date": "2027-04-20",
+   "dueAt": "2027-04-20T16:30:00-04:00",
+   "kind": "speed",
+   "text": "I bike to the lake at 10 km/h and back at 15 km/h.\n\nWhat's my average speed for the whole trip?\n\nThe slow half takes longer, so it counts more.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Bo. Lying: Fay, Hal.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 130,
+   "date": "2027-04-21",
+   "dueAt": "2027-04-21T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\n12 km/h.\n\nSay it's 30 km each way: 3 hours there, 2 back. 60 km in 5 hours: 12 km/h.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-21.png",
+   "assetId": "6b1ce7039cca0161171252dc",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 131,
+   "date": "2027-04-22",
+   "dueAt": "2027-04-22T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle.\n\nI start every Monday, finish every alarm, and sit twice in the middle of summer.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nWHITE in row 2, WHITE in row 2, RED in row 5, BLUE in row 5."
+  },
+  {
+   "day": 132,
+   "date": "2027-04-23",
+   "dueAt": "2027-04-23T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"K\" hiding among the \"X\"s. Find it. Reply with the row and column.\n\nThis one is evil. I made it. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nThe letter M.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-12.png",
+   "assetId": "6b1ce70376dbfb0a59790f7e",
+   "altText": "A grid of the character X with one K hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 133,
+   "date": "2027-04-24",
+   "dueAt": "2027-04-24T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n2, 3, 5, 7, 11, 13, ?\n\nThese numbers refuse to be divided. Respect.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 9, column 7."
+  },
+  {
+   "day": 134,
+   "date": "2027-04-25",
+   "dueAt": "2027-04-25T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nJ, F, M, A, M, J, J, A, ?\n\nIt's been in front of you every year of your life.",
+   "reply": "Answer to yesterday's brain test:\n\n17.\n\nPrime numbers: only divisible by 1 and themselves."
+  },
+  {
+   "day": 135,
+   "date": "2027-04-26",
+   "dueAt": "2027-04-26T16:30:00-04:00",
+   "kind": "percent",
+   "text": "A store takes 30% off. Then an extra 20% off the sale price.\n\nIs that 50% off?\n\nI've been fooled by this in actual stores.",
+   "reply": "Answer to yesterday's brain test:\n\nS.\n\nMonths: January to August, then September."
+  },
+  {
+   "day": 136,
+   "date": "2027-04-27",
+   "dueAt": "2027-04-27T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many squares can you count?\n\nIf you said the obvious number, look again.",
+   "reply": "Answer to yesterday's brain test:\n\nNo. It's 44% off.\n\n$100 minus 30% is $70. Minus 20% of $70 ($14) is $56. You paid 56%, so 44% off.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-05.png",
+   "assetId": "6b1ce7049ac329252be3ffee",
+   "altText": "A 4 by 4 grid of lines. How many squares can you count?"
+  },
+  {
+   "day": 137,
+   "date": "2027-04-28",
+   "dueAt": "2027-04-28T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nIf you said a word instead of a colour, start again. I did. Three times.",
+   "reply": "Answer to yesterday's brain test:\n\n30.\n\nCount each size: 16 + 9 + 4 + 1 = 30. The big ones are the ones everyone forgets.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-22.png",
+   "assetId": "6b1ce70597a6dc17e9dc7d38",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 138,
+   "date": "2027-04-29",
+   "dueAt": "2027-04-29T16:30:00-04:00",
+   "kind": "hand",
+   "text": "How many times does the letter E show up in this line?\n\n\"Every evening I swear I'll sleep early.\"\n\nCount once. Count again. Wonder why you have two different numbers.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: purple, purple, blue, red\nRow 2: red, blue, orange, blue\nRow 3: purple, purple, yellow, orange\nRow 4: yellow, purple, red, yellow\nRow 5: blue, red, orange, red"
+  },
+  {
+   "day": 139,
+   "date": "2027-04-30",
+   "dueAt": "2027-04-30T16:30:00-04:00",
+   "kind": "order",
+   "text": "Four neighbours shovelled their driveways, one after another. Work out the order.\n\nKai is neither first nor last.\nCy is somewhere ahead of Bo.\nKai is right behind Bo.\n\nFirst to last?\n\nI watched from the window with tea. Supportive.",
+   "reply": "Answer to yesterday's brain test:\n\n8.\n\nEvery (2), evening (2), swear (1), sleep (2), early (1). The capital E counts."
+  },
+  {
+   "day": 140,
+   "date": "2027-05-01",
+   "dueAt": "2027-05-01T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 375 words a minute. Read it, then answer the question at the end.\n\nNo rewinding. Okay, rewind once.",
+   "reply": "Answer to yesterday's brain test:\n\nCy, Bo, Kai, Sal.\n\nEvery clue fits that order, and no other order fits them all.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-10-375wpm.mp4",
+   "assetId": "6b1ce7053f1677d0c95e74fd",
+   "altText": "Speed reading test video, 375 words a minute, with a question at the end."
+  },
+  {
+   "day": 141,
+   "date": "2027-05-02",
+   "dueAt": "2027-05-02T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) SSLERPIP\n2) CNSIUOH\n3) CNSAKS\n\nEverything I need, unscrambled.",
+   "reply": "Answer to yesterday's brain test:\n\nGreen. (He got purple. Twice.)\n\nThe question was: What colour sweater did Jun order?"
+  },
+  {
+   "day": 142,
+   "date": "2027-05-03",
+   "dueAt": "2027-05-03T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) CT VDS\n2) PHN CHRGR\n3) WF PSSWRD\n\nThis is my whole life, minus vowels.",
+   "reply": "Answer to yesterday's brain test:\n\nSLIPPERS, CUSHION, SNACKS.\n\nThe theme: a lazy afternoon."
+  },
+  {
+   "day": 143,
+   "date": "2027-05-04",
+   "dueAt": "2027-05-04T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nEasy, right? Count again.",
+   "reply": "Answer to yesterday's brain test:\n\nCAT VIDEOS, PHONE CHARGER, WIFI PASSWORD.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-23.png",
+   "assetId": "6b1ce70776dbfb0a59790f80",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 144,
+   "date": "2027-05-05",
+   "dueAt": "2027-05-05T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nRAIN ___\nSNOW ___\nFIRE ___\n\nLike a group chat, but for words.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nPINK in row 3, PINK in row 4, YELLOW in row 5."
+  },
+  {
+   "day": 145,
+   "date": "2027-05-06",
+   "dueAt": "2027-05-06T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"n\" hiding among the \"h\"s. Find it. Reply with the row and column.\n\nUnder 10 seconds and you have better eyes than me.",
+   "reply": "Answer to yesterday's brain test:\n\nSTORM.\n\nRAINSTORM, SNOWSTORM, FIRESTORM.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-13.png",
+   "assetId": "6b1ce7079ac329252be3ffef",
+   "altText": "A grid of the character h with one n hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 146,
+   "date": "2027-05-07",
+   "dueAt": "2027-05-07T16:30:00-04:00",
+   "kind": "comb",
+   "text": "Six teams in a curling league. Each team plays every other team twice.\n\nHow many games is that?\n\nSweeping not included.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 6, column 5."
+  },
+  {
+   "day": 147,
+   "date": "2027-05-08",
+   "dueAt": "2027-05-08T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 2, 6, 24, 120, ?\n\nSmall start. Big ending. My grocery bills do this.",
+   "reply": "Answer to yesterday's brain test:\n\n30.\n\nThere are 15 pairs of teams (6 x 5 / 2), and each pair plays twice: 30."
+  },
+  {
+   "day": 148,
+   "date": "2027-05-09",
+   "dueAt": "2027-05-09T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PURPLE written in pink ink?\n\nThis one is mean. I'm sorry. Not that sorry.",
+   "reply": "Answer to yesterday's brain test:\n\n720.\n\nMultiply by 2, then 3, then 4, then 5. Next is x6: 720.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-24.png",
+   "assetId": "6b1ce7080ecf221fa30450b8",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PURPLE written in pink ink?"
+  },
+  {
+   "day": 149,
+   "date": "2027-05-10",
+   "dueAt": "2027-05-10T16:30:00-04:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n121, 343, 212, 515, 125\n\nIt's not about maths. Or is it.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nrow 2 word 2, row 3 word 1, row 4 word 1."
+  },
+  {
+   "day": 150,
+   "date": "2027-05-11",
+   "dueAt": "2027-05-11T16:30:00-04:00",
+   "kind": "price",
+   "text": "A phone case and a charger cost $31.00 together.\nThe charger costs $19.00 more than the phone case.\n\nHow much is the phone case?\n\nYou'll want to say $12. Don't.",
+   "reply": "Answer to yesterday's brain test:\n\n125.\n\nThe others read the same backwards. 125 doesn't."
+  },
+  {
+   "day": 151,
+   "date": "2027-05-12",
+   "dueAt": "2027-05-12T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "400 words a minute. Can you keep up? There's a question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\n$6.00.\n\nThe charger is $25.00. That's $19.00 more than $6.00, and together they're $31.00.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-11-400wpm.mp4",
+   "assetId": "6b1ce709f4ef398d55b6d272",
+   "altText": "Speed reading test video, 400 words a minute, with a question at the end."
+  },
+  {
+   "day": 152,
+   "date": "2027-05-13",
+   "dueAt": "2027-05-13T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"Y\" hiding among the \"V\"s. Find it. Reply with the row and column.\n\nI found it, lost it, found it again.",
+   "reply": "Answer to yesterday's brain test:\n\nAt the beach. In January.\n\nThe question was: Where did the bus end up?",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-14.png",
+   "assetId": "6b1ce7219cca0161171252f3",
+   "altText": "A grid of the character V with one Y hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 153,
+   "date": "2027-05-14",
+   "dueAt": "2027-05-14T16:30:00-04:00",
+   "kind": "cube",
+   "text": "A big cube is painted on every side, then cut into 125 equal little cubes (5 x 5 x 5).\n\nHow many little cubes have exactly one painted sides?\n\nI'd just buy a new cube.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 3, column 4."
+  },
+  {
+   "day": 154,
+   "date": "2027-05-15",
+   "dueAt": "2027-05-15T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nIf you said a word instead of a colour, start again. I did. Three times.",
+   "reply": "Answer to yesterday's brain test:\n\n54.\n\nEach face has a 3x3 middle with paint on one side only: 9 per face, 6 faces, 54.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-25.png",
+   "assetId": "6b1ce7223e9f476b1afb7fd1",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 155,
+   "date": "2027-05-16",
+   "dueAt": "2027-05-16T16:30:00-04:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn SAD into FUN, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 4 steps?\n\nTakes a few steps. Like most things.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: yellow, yellow, blue, green\nRow 2: red, yellow, pink, green\nRow 3: red, green, blue, red\nRow 4: pink, blue, green, red\nRow 5: pink, yellow, red, blue"
+  },
+  {
+   "day": 156,
+   "date": "2027-05-17",
+   "dueAt": "2027-05-17T16:30:00-04:00",
+   "kind": "hand",
+   "text": "My plant is three times as old as my sourdough starter.\n\nIn four months, the plant will be twice as old as the starter.\n\nHow old is the plant right now?\n\nBoth are still alive. Neither of us can explain it.",
+   "reply": "Answer to yesterday's brain test:\n\nSAD, BAD, BAN, FAN, FUN.\n\nOther routes work too, as long as every step is a real word."
+  },
+  {
+   "day": 157,
+   "date": "2027-05-18",
+   "dueAt": "2027-05-18T16:30:00-04:00",
+   "kind": "weigh",
+   "text": "12 identical cookies. One has more chocolate in it, so it's heavier.\n\nYou have a balance scale. What's the fewest weighings that always finds the heavy one?\n\nNo guessing. No luck.",
+   "reply": "Answer to yesterday's brain test:\n\n12 months.\n\nThe starter is 4 months old. Now: 12 is 3 x 4. In four months: 16 is 2 x 8."
+  },
+  {
+   "day": 158,
+   "date": "2027-05-19",
+   "dueAt": "2027-05-19T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "A riddle for your coffee break.\n\nI have a head and a foot but nothing in between.\nYou spend about a third of your life with me.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nSplit them into three groups and weigh two. Either side drops, or the heavy one is in the group you left off. Each weighing cuts the field to a third. 3^3 = 27, which covers 12."
+  },
+  {
+   "day": 159,
+   "date": "2027-05-20",
+   "dueAt": "2027-05-20T16:30:00-04:00",
+   "kind": "wordprop",
+   "text": "What do these words have in common?\n\nPROPERTY\nPOTTERY\nTYPEWRITER\nREPERTOIRE\n\nHint: look down. At your keyboard.",
+   "reply": "Answer to yesterday's brain test:\n\nA bed."
+  },
+  {
+   "day": 160,
+   "date": "2027-05-21",
+   "dueAt": "2027-05-21T16:30:00-04:00",
+   "kind": "order",
+   "text": "Five friends arrived at a party. Work out the order.\n\nAsh is right behind Fay.\nBen isn't last.\nFay is somewhere ahead of Ben.\nMax is right behind Jen.\n\nFirst to last?\n\nI arrived sixth. Fashionably. Exhaustedly.",
+   "reply": "Answer to yesterday's brain test:\n\nYou can type every one of them using only the top row of letters on a keyboard: Q W E R T Y U I O P."
+  },
+  {
+   "day": 161,
+   "date": "2027-05-22",
+   "dueAt": "2027-05-22T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nTook me longer than I'll admit.",
+   "reply": "Answer to yesterday's brain test:\n\nFay, Ash, Ben, Jen, Max.\n\nEvery clue fits that order, and no other order fits them all.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-26.png",
+   "assetId": "6b1ce72297a6dc17e9dc7d47",
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 162,
+   "date": "2027-05-23",
+   "dueAt": "2027-05-23T16:30:00-04:00",
+   "kind": "lettermath",
+   "text": "If RAIN = 42 and WIND = 50, what does FOG equal?\n\nFog is having a quiet day. Relatable.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, word 1: WHITE in white."
+  },
+  {
+   "day": 163,
+   "date": "2027-05-24",
+   "dueAt": "2027-05-24T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nHAND ___\nSAND ___\nBEAN ___\n\nYour brain already knows it.",
+   "reply": "Answer to yesterday's brain test:\n\nFOG = 28.\n\nEach letter is worth its place in the alphabet, counted A = 1, B = 2, all the way to Z = 26. Add them up."
+  },
+  {
+   "day": 164,
+   "date": "2027-05-25",
+   "dueAt": "2027-05-25T16:30:00-04:00",
+   "kind": "hidden",
+   "text": "There's a hidden fruit in each sentence. The letters run across the spaces.\n\n1) Is the cap ear-shaped?\n2) The salad ate my whole afternoon.\n3) I'll call. I meant to.\n\nOne of them is very sneaky.",
+   "reply": "Answer to yesterday's brain test:\n\nBAG.\n\nHANDBAG, SANDBAG, BEANBAG."
+  },
+  {
+   "day": 165,
+   "date": "2027-05-26",
+   "dueAt": "2027-05-26T16:30:00-04:00",
+   "kind": "liar",
+   "text": "The TV remote has vanished. Three suspects.\n\nFay: \"Bo and Gus are both lying.\"\nBo: \"At least one of Fay and Gus is lying.\"\nGus: \"Fay is lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nIt's in the couch. It's always in the couch.",
+   "reply": "Answer to yesterday's brain test:\n\nPEAR, DATE, LIME."
+  },
+  {
+   "day": 166,
+   "date": "2027-05-27",
+   "dueAt": "2027-05-27T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"Z\" hiding among the \"2\"s. Find it. Reply with the row and column.\n\nYour eyes will glide right over it.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Bo, Gus. Lying: Fay.\n\nTry it: with that split every statement matches its speaker, and no other split works.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-15.png",
+   "assetId": "6b1ce7233f1677d0c95e7512",
+   "altText": "A grid of the character 2 with one Z hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 167,
+   "date": "2027-05-28",
+   "dueAt": "2027-05-28T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nCount the big ones too.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 10, column 2.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-06.png",
+   "assetId": "6b1ce72476dbfb0a59790f91",
+   "altText": "A 1 by 5 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 168,
+   "date": "2027-05-29",
+   "dueAt": "2027-05-29T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n5, 7, 11, 17, 25, ?\n\nOne of the easier ones. Take the win.",
+   "reply": "Answer to yesterday's brain test:\n\n15.\n\nPick any two of the 6 vertical lines and any two of the 2 horizontal lines: 15 x 1 = 15."
+  },
+  {
+   "day": 169,
+   "date": "2027-05-30",
+   "dueAt": "2027-05-30T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 400 words a minute. Question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\n35.\n\nThe gaps are 2, 4, 6, 8, so the next gap is 10.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-12-400wpm.mp4",
+   "assetId": "6b1ce72576dbfb0a59790f93",
+   "altText": "Speed reading test video, 400 words a minute, with a question at the end."
+  },
+  {
+   "day": 170,
+   "date": "2027-05-31",
+   "dueAt": "2027-05-31T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) TLOWE\n2) MOASPHO\n3) HBTTBUA\n\nWhere I do my best thinking. And my worst singing.",
+   "reply": "Answer to yesterday's brain test:\n\nSix.\n\nThe question was: How many cookies did her brother eat?"
+  },
+  {
+   "day": 171,
+   "date": "2027-06-01",
+   "dueAt": "2027-06-01T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter N appear in this line?\n\n\"Nobody needs nine notifications about one noodle order.\"\n\nI got it wrong the first time. Obviously.",
+   "reply": "Answer to yesterday's brain test:\n\nTOWEL, SHAMPOO, BATHTUB.\n\nThe theme: the bathroom."
+  },
+  {
+   "day": 172,
+   "date": "2027-06-02",
+   "dueAt": "2027-06-02T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If today is Sunday, what day of the week is it 30 days from now?\n\nA month-ish of Sundays.",
+   "reply": "Answer to yesterday's brain test:\n\n8.\n\nNobody (1), needs (1), nine (2), notifications (2), one (1), noodle (1)."
+  },
+  {
+   "day": 173,
+   "date": "2027-06-03",
+   "dueAt": "2027-06-03T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Odd one out.\n\nSTAR\nDOG\nLIVE\nNAP\nTEA\n\nOne of these doesn't belong. Tea would never betray me like this, and yet.",
+   "reply": "Answer to yesterday's brain test:\n\nTuesday.\n\n30 days is 4 weeks and 2 days. Whole weeks don't change the day, so just count 2 forward from Sunday."
+  },
+  {
+   "day": 174,
+   "date": "2027-06-04",
+   "dueAt": "2027-06-04T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PURPLE written in blue ink?\n\nCount once. Count again. Disagree with yourself.",
+   "reply": "Answer to yesterday's brain test:\n\nTEA.\n\nRead the others backwards: RATS, GOD, EVIL, PAN.\n\nTEA backwards is AET. Not a word. Tea remains innocent.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-27.png",
+   "assetId": "6b1ce72697a6dc17e9dc7d4b",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PURPLE written in blue ink?"
+  },
+  {
+   "day": 175,
+   "date": "2027-06-05",
+   "dueAt": "2027-06-05T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) DRK MD\n2) LST MNT\n3) SCRN TM\n\nThings I own. Emotionally.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 3 word 1, row 3 word 2."
+  },
+  {
+   "day": 176,
+   "date": "2027-06-06",
+   "dueAt": "2027-06-06T16:30:00-04:00",
+   "kind": "clock",
+   "text": "A clock says 2:20.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nTwenty past two. The hour hand moves too, remember.",
+   "reply": "Answer to yesterday's brain test:\n\nDARK MODE, LAST MINUTE, SCREEN TIME."
+  },
+  {
+   "day": 177,
+   "date": "2027-06-07",
+   "dueAt": "2027-06-07T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\n50 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 2:20 it's 10 degrees past the 2.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-28.png",
+   "assetId": "6b1ce7263f1677d0c95e7515",
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 178,
+   "date": "2027-06-08",
+   "dueAt": "2027-06-08T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nZ, X, V, T, R, ?\n\nBackwards. Like my morning routine.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nPURPLE in row 1, PINK in row 3, WHITE in row 5, PINK in row 5."
+  },
+  {
+   "day": 179,
+   "date": "2027-06-09",
+   "dueAt": "2027-06-09T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"8\" hiding among the \"3\"s. Find it. Reply with the row and column.\n\nEasy mode. Enjoy it while it lasts.",
+   "reply": "Answer to yesterday's brain test:\n\nP.\n\nEvery second letter, going backwards.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-16.png",
+   "assetId": "6b1ce7270ecf221fa30450ce",
+   "altText": "A grid of the character 3 with one 8 hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 180,
+   "date": "2027-06-10",
+   "dueAt": "2027-06-10T16:30:00-04:00",
+   "kind": "rate",
+   "text": "If 5 cats catch 5 mice in 5 minutes, how many cats catch 100 mice in 100 minutes?\n\nMy cat would catch none and take a nap.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 8, column 3."
+  },
+  {
+   "day": 181,
+   "date": "2027-06-11",
+   "dueAt": "2027-06-11T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 4, 2, 5, 3, 6, ?\n\nTwo things happening at once. Like me \"working\".",
+   "reply": "Answer to yesterday's brain test:\n\n5 cats.\n\nEach cat catches one mouse every 5 minutes, so 20 mice in 100 minutes. 5 cats x 20 = 100."
+  },
+  {
+   "day": 182,
+   "date": "2027-06-12",
+   "dueAt": "2027-06-12T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nGo slow and get them all right, or go fast and get them all wrong. Your call.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nTwo sequences taking turns: 1, 2, 3, 4 and 4, 5, 6. Next is the first one's 4.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-29.png",
+   "assetId": "6b1ce7289cca0161171252f8",
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 183,
+   "date": "2027-06-13",
+   "dueAt": "2027-06-13T16:30:00-04:00",
+   "kind": "hand",
+   "text": "A cube is painted on every side. Then it's cut into 27 equal little cubes.\n\nHow many little cubes have paint on exactly two sides?\n\nI painted a room once. It took a year. This should be faster.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: blue, green, blue, white\nRow 2: green, white, blue, blue\nRow 3: blue, white, pink, pink\nRow 4: orange, white, green, blue\nRow 5: white, orange, white, green"
+  },
+  {
+   "day": 184,
+   "date": "2027-06-14",
+   "dueAt": "2027-06-14T16:30:00-04:00",
+   "kind": "comb",
+   "text": "I have 4 mugs and 3 teas. How many different mug-and-tea combinations can I make?\n\nI'll still use the same mug every time.",
+   "reply": "Answer to yesterday's brain test:\n\n12.\n\nThey're the middle cube on each edge, and a cube has 12 edges.\n\n(8 have three painted sides, 6 have one, and 1 in the very centre has none.)"
+  },
+  {
+   "day": 185,
+   "date": "2027-06-15",
+   "dueAt": "2027-06-15T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 425 words a minute. Read it, then answer the question at the end.\n\nKeep your eyes on the red letter.",
+   "reply": "Answer to yesterday's brain test:\n\n12.\n\n4 mugs x 3 teas = 12.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-13-425wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 425 words a minute, with a question at the end."
+  },
+  {
+   "day": 186,
+   "date": "2027-06-16",
+   "dueAt": "2027-06-16T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle time.\n\nI have a spine but no bones.\nI'm the reason you go to sleep an hour late.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nA map.\n\nThe question was: What did Omar bring?"
+  },
+  {
+   "day": 187,
+   "date": "2027-06-17",
+   "dueAt": "2027-06-17T16:30:00-04:00",
+   "kind": "order",
+   "text": "Four cousins took turns on the sled. Work out the order.\n\nNia is neither first nor last.\nRaj is somewhere ahead of Ivy.\nNia is right behind Ivy.\n\nFirst to last?\n\nI waited at the bottom. With snacks.",
+   "reply": "Answer to yesterday's brain test:\n\nA book."
+  },
+  {
+   "day": 188,
+   "date": "2027-06-18",
+   "dueAt": "2027-06-18T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nRaj, Ivy, Nia, Dee.\n\nEvery clue fits that order, and no other order fits them all.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-30.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 189,
+   "date": "2027-06-19",
+   "dueAt": "2027-06-19T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"j\" hiding among the \"i\"s. Find it. Reply with the row and column.\n\nSquint if you need to. I did.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nGREEN in row 1, RED in row 4, PURPLE in row 4.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-17.png",
+   "assetId": null,
+   "altText": "A grid of the character i with one j hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 190,
+   "date": "2027-06-20",
+   "dueAt": "2027-06-20T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) LT BRKFST\n2) WKND PLNS\n3) DSHS N TH SNK\n\nAll three happened to me this week.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, column 2."
+  },
+  {
+   "day": 191,
+   "date": "2027-06-21",
+   "dueAt": "2027-06-21T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many squares can you count?\n\nIt's more than you think. It's always more than you think.",
+   "reply": "Answer to yesterday's brain test:\n\nLATE BREAKFAST, WEEKEND PLANS, DISHES IN THE SINK.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-07.png",
+   "assetId": null,
+   "altText": "A 2 by 5 grid of lines. How many squares can you count?"
+  },
+  {
+   "day": 192,
+   "date": "2027-06-22",
+   "dueAt": "2027-06-22T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Word ladder.\n\nTurn NAP into JOB, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in three steps?\n\nSame journey I make every Monday. Same amount of pain.",
+   "reply": "Answer to yesterday's brain test:\n\n14.\n\nCount each size: 10 + 4 = 14. The big ones are the ones everyone forgets."
+  },
+  {
+   "day": 193,
+   "date": "2027-06-23",
+   "dueAt": "2027-06-23T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If today is Thursday, what day of the week is it 77 days from now?\n\nLucky number. Unlucky maths.",
+   "reply": "Answer to yesterday's brain test:\n\nNAP, NAB, JAB, JOB.\n\n(NAP, NAB, NOB, JOB works too.)"
+  },
+  {
+   "day": 194,
+   "date": "2027-06-24",
+   "dueAt": "2027-06-24T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word RED written in pink ink?\n\nNot the colour. Not the word. Both.",
+   "reply": "Answer to yesterday's brain test:\n\nThursday.\n\n77 days is 11 weeks and 0 days. Whole weeks don't change the day, so just count 0 forward from Thursday.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-31.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word RED written in pink ink?"
+  },
+  {
+   "day": 195,
+   "date": "2027-06-25",
+   "dueAt": "2027-06-25T16:30:00-04:00",
+   "kind": "age",
+   "text": "My winter coat is four times as old as my boots.\n\nIn 4 years, it'll be three times as old.\n\nHow old is my winter coat right now?\n\nNeither has been washed. We don't talk about it.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nrow 2 word 4, row 4 word 4, row 5 word 3."
+  },
+  {
+   "day": 196,
+   "date": "2027-06-26",
+   "dueAt": "2027-06-26T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nCUP ___\nPAN ___\nFRUIT ___\n\nA good one for the commute.",
+   "reply": "Answer to yesterday's brain test:\n\n32 years.\n\nMy boots is 8. Now: 32 = 4 x 8. In 4: 36 = 3 x 12."
+  },
+  {
+   "day": 197,
+   "date": "2027-06-27",
+   "dueAt": "2027-06-27T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter A appear in this line?\n\n\"A nap at an awkward angle always aches afterwards.\"\n\nDon't skim. Your eyes will lie to you.",
+   "reply": "Answer to yesterday's brain test:\n\nCAKE.\n\nCUPCAKE, PANCAKE, FRUITCAKE."
+  },
+  {
+   "day": 198,
+   "date": "2027-06-28",
+   "dueAt": "2027-06-28T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n64, 32, 16, 8, 4, ?\n\nToo easy? It's Sunday energy. Or whatever day it is.",
+   "reply": "Answer to yesterday's brain test:\n\n12.\n\nA (1), nap (1), at (1), an (1), awkward (2), angle (1), always (2), aches (1), afterwards (2)."
+  },
+  {
+   "day": 199,
+   "date": "2027-06-29",
+   "dueAt": "2027-06-29T16:30:00-04:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n12, 21, 33, 39, 44\n\nAdd up the digits. That's a hint. That's the whole hint.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nHalve it each time."
+  },
+  {
+   "day": 200,
+   "date": "2027-06-30",
+   "dueAt": "2027-06-30T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "425 words a minute. Can you keep up? There's a question at the end.\n\nNo rewinding. Okay, rewind once.",
+   "reply": "Answer to yesterday's brain test:\n\n44.\n\nThe others are multiples of 3. 44 isn't.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-14-425wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 425 words a minute, with a question at the end."
+  },
+  {
+   "day": 201,
+   "date": "2027-07-01",
+   "dueAt": "2027-07-01T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) SRETAPL\n2) NAARELCD\n3) DILENDAE\n\nOne of these is scarier than the others.",
+   "reply": "Answer to yesterday's brain test:\n\nWednesday.\n\nThe question was: On which day was the milk thrown out?"
+  },
+  {
+   "day": 202,
+   "date": "2027-07-02",
+   "dueAt": "2027-07-02T16:30:00-04:00",
+   "kind": "jugs",
+   "text": "You have a 5-litre jug and a 8-litre jug. No markings. A tap.\n\nMeasure exactly 2 litres.\n\nTwo litres. For one plant. Dramatic.",
+   "reply": "Answer to yesterday's brain test:\n\nSTAPLER, CALENDAR, DEADLINE.\n\nThe theme: the office."
+  },
+  {
+   "day": 203,
+   "date": "2027-07-03",
+   "dueAt": "2027-07-03T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\n20 words. Under 14 seconds is very good. Over a minute is me.",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 5. Pour the 5 into the 8. Fill the 5. Pour the 5 into the 8. Now one jug holds 2.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-32.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 204,
+   "date": "2027-07-04",
+   "dueAt": "2027-07-04T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"V\" hiding among the \"U\"s. Find it. Reply with the row and column.\n\nThis one is evil. I made it. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: purple, blue, purple, blue\nRow 2: blue, purple, blue, yellow\nRow 3: red, green, blue, red\nRow 4: blue, red, red, red\nRow 5: blue, purple, red, purple",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-18.png",
+   "assetId": null,
+   "altText": "A grid of the character U with one V hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 205,
+   "date": "2027-07-05",
+   "dueAt": "2027-07-05T16:30:00-04:00",
+   "kind": "price",
+   "text": "A hot chocolate and a marshmallow cost $4.30 together.\nThe hot chocolate costs $4.10 more than the marshmallow.\n\nHow much is the marshmallow?\n\nQuick. Don't think. Okay, think.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 9, column 8."
+  },
+  {
+   "day": 206,
+   "date": "2027-07-06",
+   "dueAt": "2027-07-06T16:30:00-04:00",
+   "kind": "clock",
+   "text": "A clock says 4:40.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nTwenty to five. Take your time. I took mine.",
+   "reply": "Answer to yesterday's brain test:\n\n$0.10.\n\nThe hot chocolate is $4.20. That's $4.10 more than $0.10, and together they're $4.30."
+  },
+  {
+   "day": 207,
+   "date": "2027-07-07",
+   "dueAt": "2027-07-07T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Quick riddle.\n\nI have teeth but I've never eaten.\nI live in your bathroom drawer.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n100 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 4:40 it's 20 degrees past the 4."
+  },
+  {
+   "day": 208,
+   "date": "2027-07-08",
+   "dueAt": "2027-07-08T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"n\" hiding among the \"m\"s. Find it. Reply with the row and column.\n\nUnder 10 seconds and you have better eyes than me.",
+   "reply": "Answer to yesterday's brain test:\n\nA comb.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-19.png",
+   "assetId": null,
+   "altText": "A grid of the character m with one n hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 209,
+   "date": "2027-07-09",
+   "dueAt": "2027-07-09T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Three friends at my place. The last slice of cake is gone.\n\nSam: \"Jo is lying.\"\nJo: \"Ash is lying.\"\nAsh: \"Sam and Jo are both lying.\"\n\nOnly one of them is telling the truth. Who?\n\n(I'm mad at all three regardless.)",
+   "reply": "Answer to yesterday's brain test:\n\nRow 2, column 2."
+  },
+  {
+   "day": 210,
+   "date": "2027-07-10",
+   "dueAt": "2027-07-10T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nJust one. It's hiding in plain sight.",
+   "reply": "Answer to yesterday's brain test:\n\nJo.\n\nIf Ash were telling the truth, Sam would be lying, which makes Jo honest. Ash can't be right. So Ash is lying, Jo is telling the truth, and Sam is the liar.\n\nThe cake is still gone.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-33.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 211,
+   "date": "2027-07-11",
+   "dueAt": "2027-07-11T16:30:00-04:00",
+   "kind": "liar",
+   "text": "Somebody ate my leftover pad thai. Three suspects.\n\nIvy: \"Oz and Hal are both lying.\"\nOz: \"Ivy is telling the truth.\"\nHal: \"Ivy is lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nI had plans for that pad thai.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, word 4: WHITE in white."
+  },
+  {
+   "day": 212,
+   "date": "2027-07-12",
+   "dueAt": "2027-07-12T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 11, 21, 31, 41, ?\n\nOverthinking is welcome. It won't help.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Hal. Lying: Ivy, Oz.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 213,
+   "date": "2027-07-13",
+   "dueAt": "2027-07-13T16:30:00-04:00",
+   "kind": "cube",
+   "text": "A big cube is painted on every side, then cut into 64 equal little cubes (4 x 4 x 4).\n\nHow many little cubes have exactly two painted sides?\n\nI'd just buy a new cube.",
+   "reply": "Answer to yesterday's brain test:\n\n51.\n\nAdd 10 each time. That's it. That's the trick: there isn't one."
+  },
+  {
+   "day": 214,
+   "date": "2027-07-14",
+   "dueAt": "2027-07-14T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word BLUE written in purple ink?\n\nThis one is mean. I'm sorry. Not that sorry.",
+   "reply": "Answer to yesterday's brain test:\n\n24.\n\nEdge cubes that aren't corners: 2 per edge, 12 edges, 24.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-34.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word BLUE written in purple ink?"
+  },
+  {
+   "day": 215,
+   "date": "2027-07-15",
+   "dueAt": "2027-07-15T16:30:00-04:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn WET into DRY, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 5 steps?\n\nMy laundry, eventually. Allegedly.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 4 word 2, row 6 word 3."
+  },
+  {
+   "day": 216,
+   "date": "2027-07-16",
+   "dueAt": "2027-07-16T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 450 words a minute. Question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\nWET, SET, SAT, SAY, DAY, DRY.\n\nOther routes work too, as long as every step is a real word.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-15-450wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 450 words a minute, with a question at the end."
+  },
+  {
+   "day": 217,
+   "date": "2027-07-17",
+   "dueAt": "2027-07-17T16:30:00-04:00",
+   "kind": "weigh",
+   "text": "81 identical marbles. One is heavier.\n\nYou have a balance scale. What's the fewest weighings that always finds the heavy one?\n\nNo guessing. No luck.",
+   "reply": "Answer to yesterday's brain test:\n\nApril.\n\nThe question was: In which month did Ruby sell the treadmill?"
+  },
+  {
+   "day": 218,
+   "date": "2027-07-18",
+   "dueAt": "2027-07-18T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nA, Z, B, Y, C, X, ?\n\nIt's two sequences arguing.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nSplit them into three groups and weigh two. Either side drops, or the heavy one is in the group you left off. Each weighing cuts the field to a third. 3^4 = 81, which covers 81."
+  },
+  {
+   "day": 219,
+   "date": "2027-07-19",
+   "dueAt": "2027-07-19T16:30:00-04:00",
+   "kind": "lettermath",
+   "text": "If CAKE = 20 and PIE = 30, what does TART equal?\n\nDessert maths is the only maths I respect.",
+   "reply": "Answer to yesterday's brain test:\n\nD.\n\nTwo lines taking turns: A, B, C, D from the front and Z, Y, X from the back."
+  },
+  {
+   "day": 220,
+   "date": "2027-07-20",
+   "dueAt": "2027-07-20T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"Y\" hiding among the \"T\"s. Find it. Reply with the row and column.\n\nI found it, lost it, found it again.",
+   "reply": "Answer to yesterday's brain test:\n\nTART = 59.\n\nEach letter is worth its place in the alphabet, counted A = 1, B = 2, all the way to Z = 26. Add them up.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-20.png",
+   "assetId": null,
+   "altText": "A grid of the character T with one Y hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 221,
+   "date": "2027-07-21",
+   "dueAt": "2027-07-21T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) PROSSSEE\n2) NMFUIF\n3) TAARSBI\n\nMy second home. My first home is my bed.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 3, column 5."
+  },
+  {
+   "day": 222,
+   "date": "2027-07-22",
+   "dueAt": "2027-07-22T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nDOOR ___\nRUN ___\nHALL ___\n\nI got this one while making toast.",
+   "reply": "Answer to yesterday's brain test:\n\nESPRESSO, MUFFIN, BARISTA.\n\nThe theme: the coffee shop."
+  },
+  {
+   "day": 223,
+   "date": "2027-07-23",
+   "dueAt": "2027-07-23T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) SF CSHNS\n2) SNZ BTTN\n3) GRP CHT\n\nMy comfort zone, compressed.",
+   "reply": "Answer to yesterday's brain test:\n\nWAY.\n\nDOORWAY, RUNWAY, HALLWAY."
+  },
+  {
+   "day": 224,
+   "date": "2027-07-24",
+   "dueAt": "2027-07-24T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nSOFA CUSHIONS, SNOOZE BUTTON, GROUP CHAT.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-35.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 225,
+   "date": "2027-07-25",
+   "dueAt": "2027-07-25T16:30:00-04:00",
+   "kind": "hidden",
+   "text": "There's a hidden kitchen thing in each sentence. The letters run across the spaces.\n\n1) I'll stop and wait.\n2) Help others when you can.\n3) The Mac updated overnight.\n\nThe trick is to ignore the spaces.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nGREEN in row 1, BLUE in row 2, WHITE in row 5."
+  },
+  {
+   "day": 226,
+   "date": "2027-07-26",
+   "dueAt": "2027-07-26T16:30:00-04:00",
+   "kind": "order",
+   "text": "Five people boarded the bus. Work out the order.\n\nAna is right behind Pia.\nEli is somewhere ahead of Ana.\nViv is somewhere ahead of Eli.\nAna is neither first nor last.\n\nFirst to last?\n\nI missed it. Waved, though.",
+   "reply": "Answer to yesterday's brain test:\n\nPAN, POT, CUP."
+  },
+  {
+   "day": 227,
+   "date": "2027-07-27",
+   "dueAt": "2027-07-27T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nIf you said the obvious number, look again.",
+   "reply": "Answer to yesterday's brain test:\n\nViv, Eli, Pia, Ana, Uma.\n\nEvery clue fits that order, and no other order fits them all.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-08.png",
+   "assetId": null,
+   "altText": "A 3 by 3 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 228,
+   "date": "2027-07-28",
+   "dueAt": "2027-07-28T16:30:00-04:00",
+   "kind": "wordprop",
+   "text": "What do these words have in common?\n\nLEVEL\nRADAR\nCIVIC\nROTOR\n\nSame energy as my week: no matter which way you look at it.",
+   "reply": "Answer to yesterday's brain test:\n\n36.\n\nPick any two of the 4 vertical lines and any two of the 4 horizontal lines: 6 x 6 = 36."
+  },
+  {
+   "day": 229,
+   "date": "2027-07-29",
+   "dueAt": "2027-07-29T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n4, 9, 19, 39, 79, ?\n\nYour calculator is allowed. Your dignity is optional.",
+   "reply": "Answer to yesterday's brain test:\n\nThey're palindromes: the same forwards and backwards."
+  },
+  {
+   "day": 230,
+   "date": "2027-07-30",
+   "dueAt": "2027-07-30T16:30:00-04:00",
+   "kind": "speed",
+   "text": "We drive to the cottage at 60 km/h and back at 90 km/h.\n\nWhat's my average speed for the whole trip?\n\n75 is the wrong answer everyone gives. Including me.",
+   "reply": "Answer to yesterday's brain test:\n\n159.\n\nDouble it, then add one. 79 x 2 + 1 = 159."
+  },
+  {
+   "day": 231,
+   "date": "2027-07-31",
+   "dueAt": "2027-07-31T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 450 words a minute. Read it, then answer the question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\n72 km/h.\n\nSay it's 180 km each way: 3 hours there, 2 back. 360 km in 5 hours: 72 km/h.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-16-450wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 450 words a minute, with a question at the end."
+  },
+  {
+   "day": 232,
+   "date": "2027-08-01",
+   "dueAt": "2027-08-01T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nOut loud counts. Whispering counts. Mumbling into your coffee counts.",
+   "reply": "Answer to yesterday's brain test:\n\nBlue.\n\nThe question was: What colour was the goose's scarf?",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-36.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 233,
+   "date": "2027-08-02",
+   "dueAt": "2027-08-02T16:30:00-04:00",
+   "kind": "hand",
+   "text": "What comes next?\n\n2, 3, 5, 9, 17, ?\n\nIt's not primes. Don't fall for it. 9 is right there, looking at you.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: purple, white, blue, pink\nRow 2: orange, white, purple, pink\nRow 3: purple, blue, pink, white\nRow 4: orange, purple, orange, blue\nRow 5: white, blue, blue, purple\nRow 6: purple, yellow, pink, orange"
+  },
+  {
+   "day": 234,
+   "date": "2027-08-03",
+   "dueAt": "2027-08-03T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle. No googling.\n\nI have rings but no fingers.\nI'm probably older than everyone on your street.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n33.\n\nDouble it, then subtract one. 17 x 2 - 1 = 33."
+  },
+  {
+   "day": 235,
+   "date": "2027-08-04",
+   "dueAt": "2027-08-04T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"e\" hiding among the \"a\"s. Find it. Reply with the row and column.\n\nYour eyes will glide right over it.",
+   "reply": "Answer to yesterday's brain test:\n\nA tree.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-21.png",
+   "assetId": null,
+   "altText": "A grid of the character a with one e hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 236,
+   "date": "2027-08-05",
+   "dueAt": "2027-08-05T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nEasy, right? Count again.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 10, column 4.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-37.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 237,
+   "date": "2027-08-06",
+   "dueAt": "2027-08-06T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Riddle.\n\nThe more you check me, the bigger I get.\nOnce a week your phone tells you exactly how big.\nYou look away like it's an eclipse.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nYELLOW in row 3, RED in row 4, ORANGE in row 5, PURPLE in row 6."
+  },
+  {
+   "day": 238,
+   "date": "2027-08-07",
+   "dueAt": "2027-08-07T16:30:00-04:00",
+   "kind": "comb",
+   "text": "A lock has 3 dials, each numbered 0 to 9.\n\nHow many possible codes are there?\n\nMine is 000. Nobody would ever guess.",
+   "reply": "Answer to yesterday's brain test:\n\nYour screen time.\n\nMine sent its weekly report. I've decided not to open it, out of respect for both of us."
+  },
+  {
+   "day": 239,
+   "date": "2027-08-08",
+   "dueAt": "2027-08-08T16:30:00-04:00",
+   "kind": "percent",
+   "text": "My screen time went up 20% last week, then down 20% this week.\n\nAm I back where I started?\n\nNot the answer I wanted either.",
+   "reply": "Answer to yesterday's brain test:\n\n1,000.\n\n10 x 10 x 10 = 1,000. From 000 to 999."
+  },
+  {
+   "day": 240,
+   "date": "2027-08-09",
+   "dueAt": "2027-08-09T16:30:00-04:00",
+   "kind": "liar",
+   "text": "Someone put an empty box back in the cupboard. Three suspects.\n\nLiv: \"Viv is lying.\"\nViv: \"All three of us are lying.\"\nNia: \"Liv and Viv are both lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nThere's a special place for these people.",
+   "reply": "Answer to yesterday's brain test:\n\nNo. Down 4% overall.\n\n100 hours up 20% is 120. Down 20% of 120 is 96. Still too many hours."
+  },
+  {
+   "day": 241,
+   "date": "2027-08-10",
+   "dueAt": "2027-08-10T16:30:00-04:00",
+   "kind": "clock",
+   "text": "A clock says 7:20.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nTwenty past seven. When I'm usually still pretending to be asleep.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Liv. Lying: Viv, Nia.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 242,
+   "date": "2027-08-11",
+   "dueAt": "2027-08-11T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If today is Tuesday, what day of the week is it 500 days from now?\n\n500 days. Roughly how long I've meant to clean the oven.",
+   "reply": "Answer to yesterday's brain test:\n\n100 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 7:20 it's 10 degrees past the 7."
+  },
+  {
+   "day": 243,
+   "date": "2027-08-12",
+   "dueAt": "2027-08-12T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word WHITE written in red ink?\n\nCount once. Count again. Disagree with yourself.",
+   "reply": "Answer to yesterday's brain test:\n\nFriday.\n\n500 days is 71 weeks and 3 days. Whole weeks don't change the day, so just count 3 forward from Tuesday.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-38.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word WHITE written in red ink?"
+  },
+  {
+   "day": 244,
+   "date": "2027-08-13",
+   "dueAt": "2027-08-13T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter L appear in this line?\n\n\"I'll fold all the laundry tomorrow, allegedly.\"\n\nEasy? Count again.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 5 word 4, row 6 word 1."
+  },
+  {
+   "day": 245,
+   "date": "2027-08-14",
+   "dueAt": "2027-08-14T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"e\" hiding among the \"c\"s. Find it. Reply with the row and column.\n\nEasy mode. Enjoy it while it lasts.",
+   "reply": "Answer to yesterday's brain test:\n\n9.\n\nI'll (2), fold (1), all (2), laundry (1), allegedly (3).",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-22.png",
+   "assetId": null,
+   "altText": "A grid of the character c with one e hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 246,
+   "date": "2027-08-15",
+   "dueAt": "2027-08-15T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n2, 4, 12, 48, 240, ?\n\nAlso the number of minutes in a day. Coincidence. Mostly.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 11, column 3."
+  },
+  {
+   "day": 247,
+   "date": "2027-08-16",
+   "dueAt": "2027-08-16T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nGo slow and get them all right, or go fast and get them all wrong. Your call.",
+   "reply": "Answer to yesterday's brain test:\n\n1,440.\n\nMultiply by 2, then 3, then 4, then 5. Next is x6: 1,440.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-39.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 248,
+   "date": "2027-08-17",
+   "dueAt": "2027-08-17T16:30:00-04:00",
+   "kind": "age",
+   "text": "My kettle is five times as old as my toaster.\n\nIn 3 years, it'll be twice as old.\n\nHow old is my kettle right now?\n\nAppliance drama is real.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: blue, white, yellow, blue\nRow 2: white, green, blue, orange\nRow 3: yellow, blue, blue, white\nRow 4: blue, orange, blue, white\nRow 5: yellow, white, yellow, yellow\nRow 6: blue, yellow, blue, white"
+  },
+  {
+   "day": 249,
+   "date": "2027-08-18",
+   "dueAt": "2027-08-18T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "475 words a minute. Can you keep up? There's a question at the end.\n\nKeep your eyes on the red letter.",
+   "reply": "Answer to yesterday's brain test:\n\n5 years.\n\nMy toaster is 1. Now: 5 = 5 x 1. In 3: 8 = 2 x 4.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-17-475wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 475 words a minute, with a question at the end."
+  },
+  {
+   "day": 250,
+   "date": "2027-08-19",
+   "dueAt": "2027-08-19T16:30:00-04:00",
+   "kind": "order",
+   "text": "Four coworkers left the office on Friday. Work out the order.\n\nAsh is neither first nor last.\nBo isn't last.\nCy is right behind Ben.\n\nFirst to last?\n\nNobody stayed late. As it should be.",
+   "reply": "Answer to yesterday's brain test:\n\nFour.\n\nThe question was: How many videos did Felix watch?"
+  },
+  {
+   "day": 251,
+   "date": "2027-08-20",
+   "dueAt": "2027-08-20T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nEAR ___\nHEAD ___\nMICRO ___\n\nIf you get it fast, tell no one.",
+   "reply": "Answer to yesterday's brain test:\n\nBo, Ash, Ben, Cy.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 252,
+   "date": "2027-08-21",
+   "dueAt": "2027-08-21T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nJust one. It's hiding in plain sight.",
+   "reply": "Answer to yesterday's brain test:\n\nPHONE.\n\nEARPHONE, HEADPHONE, MICROPHONE.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-40.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 253,
+   "date": "2027-08-22",
+   "dueAt": "2027-08-22T16:30:00-04:00",
+   "kind": "jugs",
+   "text": "You have a 2-litre jug and a 9-litre jug. No markings. A tap.\n\nMeasure exactly 5 litres.\n\nSmall jug, big jug, medium problem.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, word 1: PINK in pink."
+  },
+  {
+   "day": 254,
+   "date": "2027-08-23",
+   "dueAt": "2027-08-23T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many squares can you count?\n\nCount the big ones too.",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 9. Pour the 9 into the 2. Empty the 2. Pour the 9 into the 2. Now one jug holds 5.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-09.png",
+   "assetId": null,
+   "altText": "A 4 by 5 grid of lines. How many squares can you count?"
+  },
+  {
+   "day": 255,
+   "date": "2027-08-24",
+   "dueAt": "2027-08-24T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"7\" hiding among the \"1\"s. Find it. Reply with the row and column.\n\nSquint if you need to. I did.",
+   "reply": "Answer to yesterday's brain test:\n\n40.\n\nCount each size: 20 + 12 + 6 + 2 = 40. The big ones are the ones everyone forgets.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-23.png",
+   "assetId": null,
+   "altText": "A grid of the character 1 with one 7 hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 256,
+   "date": "2027-08-25",
+   "dueAt": "2027-08-25T16:30:00-04:00",
+   "kind": "hand",
+   "text": "You have a 3-litre jug and a 5-litre jug. No markings. Unlimited water.\n\nMeasure exactly 4 litres.\n\nI just wanted a pot of tea. Why is everything a test.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 11, column 9."
+  },
+  {
+   "day": 257,
+   "date": "2027-08-26",
+   "dueAt": "2027-08-26T16:30:00-04:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n8, 27, 64, 100, 125\n\n100 has never been so left out.",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 5. Pour it into the 3 until full (2 left).\nEmpty the 3. Pour the 2 into it.\nFill the 5 again and top up the 3 (it takes 1).\n\n4 litres left in the 5. Tea."
+  },
+  {
+   "day": 258,
+   "date": "2027-08-27",
+   "dueAt": "2027-08-27T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) PITUL\n2) VESLHO\n3) DIYAS\n\nThings I'll think about in April and forget by May.",
+   "reply": "Answer to yesterday's brain test:\n\n100.\n\nThe others are cubes: 2x2x2, 3x3x3, 4x4x4, 5x5x5. 100 isn't."
+  },
+  {
+   "day": 259,
+   "date": "2027-08-28",
+   "dueAt": "2027-08-28T16:30:00-04:00",
+   "kind": "lettermath",
+   "text": "If DOG = 55 and CAT = 57, what does EMU equal?\n\nCareful. It's not the usual way round.",
+   "reply": "Answer to yesterday's brain test:\n\nTULIP, SHOVEL, DAISY.\n\nThe theme: the garden."
+  },
+  {
+   "day": 260,
+   "date": "2027-08-29",
+   "dueAt": "2027-08-29T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n10, 9, 7, 4, ?\n\nIt's counting down. Unlike my to-do list.",
+   "reply": "Answer to yesterday's brain test:\n\nEMU = 42.\n\nEach letter is worth its place in the alphabet, counted backwards: Z = 1, Y = 2, all the way to A = 26. Add them up."
+  },
+  {
+   "day": 261,
+   "date": "2027-08-30",
+   "dueAt": "2027-08-30T16:30:00-04:00",
+   "kind": "price",
+   "text": "A pair of mittens and a hat cost $27.00 together.\nThe hat costs $9.00 more than the pair of mittens.\n\nHow much is the pair of mittens?\n\nWinter maths. My least favourite kind.",
+   "reply": "Answer to yesterday's brain test:\n\n0.\n\nSubtract 1, then 2, then 3. Next, subtract 4."
+  },
+  {
+   "day": 262,
+   "date": "2027-08-31",
+   "dueAt": "2027-08-31T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) PLLW FRT\n2) CMFRT FD\n3) LST RMT\n\nThese are basically my hobbies.",
+   "reply": "Answer to yesterday's brain test:\n\n$9.00.\n\nThe hat is $18.00. That's $9.00 more than $9.00, and together they're $27.00."
+  },
+  {
+   "day": 263,
+   "date": "2027-09-01",
+   "dueAt": "2027-09-01T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle.\n\nI have keys that open nothing.\nThe only song I know is the one you're bad at.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nPILLOW FORT, COMFORT FOOD, LOST REMOTE."
+  },
+  {
+   "day": 264,
+   "date": "2027-09-02",
+   "dueAt": "2027-09-02T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PINK written in red ink?\n\nThis one is mean. I'm sorry. Not that sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nA piano.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-41.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PINK written in red ink?"
+  },
+  {
+   "day": 265,
+   "date": "2027-09-03",
+   "dueAt": "2027-09-03T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "If the day after tomorrow is Saturday, what was the day before yesterday?\n\nRead it twice. I read it four times. No shame.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nrow 1 word 2, row 3 word 2, row 3 word 3, row 5 word 4."
+  },
+  {
+   "day": 266,
+   "date": "2027-09-04",
+   "dueAt": "2027-09-04T16:30:00-04:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn TEA into POT, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 4 steps?\n\nTea goes in the pot. Or the other way round, here.",
+   "reply": "Answer to yesterday's brain test:\n\nTuesday.\n\nIf the day after tomorrow is Saturday, today is Thursday. Two days back from Thursday is Tuesday."
+  },
+  {
+   "day": 267,
+   "date": "2027-09-05",
+   "dueAt": "2027-09-05T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 475 words a minute. Question at the end.\n\nNo rewinding. Okay, rewind once.",
+   "reply": "Answer to yesterday's brain test:\n\nTEA, SEA, SET, PET, POT.\n\nOther routes work too, as long as every step is a real word.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-18-475wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 475 words a minute, with a question at the end."
+  },
+  {
+   "day": 268,
+   "date": "2027-09-06",
+   "dueAt": "2027-09-06T16:30:00-04:00",
+   "kind": "hand",
+   "text": "If CAT = 24 and DOG = 26, what does NAP equal?\n\nThe answer is higher than both. As it should be.",
+   "reply": "Answer to yesterday's brain test:\n\nNinety.\n\nThe question was: How old was Grandma at the party?"
+  },
+  {
+   "day": 269,
+   "date": "2027-09-07",
+   "dueAt": "2027-09-07T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nEasy, right? Count again.",
+   "reply": "Answer to yesterday's brain test:\n\n31.\n\nEach letter is its place in the alphabet. N (14) + A (1) + P (16) = 31.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-42.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 270,
+   "date": "2027-09-08",
+   "dueAt": "2027-09-08T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"O\" hiding among the \"D\"s. Find it. Reply with the row and column.\n\nThis one is evil. I made it. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nORANGE in row 1, PURPLE in row 5, GREEN in row 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-24.png",
+   "assetId": null,
+   "altText": "A grid of the character D with one O hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 271,
+   "date": "2027-09-09",
+   "dueAt": "2027-09-09T16:30:00-04:00",
+   "kind": "hidden",
+   "text": "There's a hidden weather word in each sentence. The letters run across the spaces.\n\n1) Is now a good time?\n2) Put the bra in the drawer.\n3) I saw indigo paint on sale.\n\nGood luck. I'll be on the couch.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, column 5."
+  },
+  {
+   "day": 272,
+   "date": "2027-09-10",
+   "dueAt": "2027-09-10T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "A riddle for your coffee break.\n\nI can be cracked, made, told and played.\nNobody has ever eaten me.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nSNOW, RAIN, WIND."
+  },
+  {
+   "day": 273,
+   "date": "2027-09-11",
+   "dueAt": "2027-09-11T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nOut loud counts. Whispering counts. Mumbling into your coffee counts.",
+   "reply": "Answer to yesterday's brain test:\n\nA joke.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-43.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 274,
+   "date": "2027-09-12",
+   "dueAt": "2027-09-12T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nC, F, I, L, O, ?\n\nSteady. Reliable. Unlike my Wi-Fi.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: blue, blue, pink, yellow\nRow 2: white, white, orange, pink\nRow 3: yellow, white, orange, green\nRow 4: orange, green, white, pink\nRow 5: orange, blue, green, white\nRow 6: blue, yellow, white, blue"
+  },
+  {
+   "day": 275,
+   "date": "2027-09-13",
+   "dueAt": "2027-09-13T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 500 words a minute. Read it, then answer the question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\nR.\n\nEvery third letter.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-19-500wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 500 words a minute, with a question at the end."
+  },
+  {
+   "day": 276,
+   "date": "2027-09-14",
+   "dueAt": "2027-09-14T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nSKY ___\nWATER ___\nPIPE ___\n\nThree words walk into a bar.",
+   "reply": "Answer to yesterday's brain test:\n\nCrazy eights.\n\nThe question was: What card game did they play?"
+  },
+  {
+   "day": 277,
+   "date": "2027-09-15",
+   "dueAt": "2027-09-15T16:30:00-04:00",
+   "kind": "wordprop",
+   "text": "What do these words have in common?\n\nFACETIOUS\nABSTEMIOUS\nARSENIOUS\nCAESIOUS\n\nBonus points if you can use any of them in a sentence.",
+   "reply": "Answer to yesterday's brain test:\n\nLINE.\n\nSKYLINE, WATERLINE, PIPELINE."
+  },
+  {
+   "day": 278,
+   "date": "2027-09-16",
+   "dueAt": "2027-09-16T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"N\" hiding among the \"H\"s. Find it. Reply with the row and column.\n\nUnder 10 seconds and you have better eyes than me.",
+   "reply": "Answer to yesterday's brain test:\n\nEach one has all five vowels, A E I O U, in order and only once.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-25.png",
+   "assetId": null,
+   "altText": "A grid of the character H with one N hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 279,
+   "date": "2027-09-17",
+   "dueAt": "2027-09-17T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 4, column 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-44.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 280,
+   "date": "2027-09-18",
+   "dueAt": "2027-09-18T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 2, 5, 14, 41, ?\n\nThis one is sneaky. I trusted it and it let me down.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nWHITE in row 4, YELLOW in row 5, RED in row 6."
+  },
+  {
+   "day": 281,
+   "date": "2027-09-19",
+   "dueAt": "2027-09-19T16:30:00-04:00",
+   "kind": "liar",
+   "text": "Someone keeps stealing the good pen. Three suspects.\n\nJen: \"Exactly one of us is lying.\"\nMax: \"Jen is lying.\"\nNia: \"All three of us are lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nIt's a very good pen.",
+   "reply": "Answer to yesterday's brain test:\n\n122.\n\nTimes 3, minus 1. 41 x 3 - 1 = 122."
+  },
+  {
+   "day": 282,
+   "date": "2027-09-20",
+   "dueAt": "2027-09-20T16:30:00-04:00",
+   "kind": "price",
+   "text": "A notebook and a pen cost $7.10 together.\nThe notebook costs $6.90 more than the pen.\n\nHow much is the pen?\n\nTwenty cents is not the answer. Sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Max. Lying: Jen, Nia.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 283,
+   "date": "2027-09-21",
+   "dueAt": "2027-09-21T16:30:00-04:00",
+   "kind": "lettermath",
+   "text": "If ABC = 75 and XYZ = 6, what does ZZZ equal?\n\nHint: Z is worth less than you'd think here.",
+   "reply": "Answer to yesterday's brain test:\n\n$0.10.\n\nThe notebook is $7.00. That's $6.90 more than $0.10, and together they're $7.10."
+  },
+  {
+   "day": 284,
+   "date": "2027-09-22",
+   "dueAt": "2027-09-22T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) BRIEONW\n2) USRATCD\n3) ESRBOT\n\nUnscramble these and you've earned one.",
+   "reply": "Answer to yesterday's brain test:\n\nZZZ = 3.\n\nEach letter is worth its place in the alphabet, counted backwards: Z = 1, Y = 2, all the way to A = 26. Add them up."
+  },
+  {
+   "day": 285,
+   "date": "2027-09-23",
+   "dueAt": "2027-09-23T16:30:00-04:00",
+   "kind": "hand",
+   "text": "I walk to the café at 4 km/h. I walk home at 6 km/h, because there's coffee in me now.\n\nWhat was my average speed for the whole trip?\n\nIt's not 5. I wanted it to be 5.",
+   "reply": "Answer to yesterday's brain test:\n\nBROWNIE, CUSTARD, SORBET.\n\nThe theme: dessert."
+  },
+  {
+   "day": 286,
+   "date": "2027-09-24",
+   "dueAt": "2027-09-24T16:30:00-04:00",
+   "kind": "order",
+   "text": "Five people signed up for the book club. Work out the order.\n\nNia is somewhere ahead of Eli.\nWes is right behind Max.\nMax is somewhere ahead of Uma.\nEli is somewhere ahead of Wes.\n\nFirst to last?\n\nNone of them read the book. Same.",
+   "reply": "Answer to yesterday's brain test:\n\n4.8 km/h.\n\nSay the café is 12 km away (it isn't, I'd never). There takes 3 hours, back takes 2. That's 24 km in 5 hours.\n\nThe slow walk lasts longer, so it counts for more."
+  },
+  {
+   "day": 287,
+   "date": "2027-09-25",
+   "dueAt": "2027-09-25T16:30:00-04:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n2, 3, 5, 9, 11\n\nShort. Sharp. Like my patience.",
+   "reply": "Answer to yesterday's brain test:\n\nNia, Eli, Max, Wes, Uma.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 288,
+   "date": "2027-09-26",
+   "dueAt": "2027-09-26T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nIt's more than you think. It's always more than you think.",
+   "reply": "Answer to yesterday's brain test:\n\n9.\n\nThe others are prime. 9 is 3 x 3.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-10.png",
+   "assetId": null,
+   "altText": "A 2 by 4 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 289,
+   "date": "2027-09-27",
+   "dueAt": "2027-09-27T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter P appear in this line?\n\n\"Pillows, popcorn, pyjamas and pure procrastination.\"\n\nMy eyes gave up halfway.",
+   "reply": "Answer to yesterday's brain test:\n\n30.\n\nPick any two of the 5 vertical lines and any two of the 3 horizontal lines: 10 x 3 = 30."
+  },
+  {
+   "day": 290,
+   "date": "2027-09-28",
+   "dueAt": "2027-09-28T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word PINK written in white ink?\n\nCount once. Count again. Disagree with yourself.",
+   "reply": "Answer to yesterday's brain test:\n\n6.\n\nPillows (1), popcorn (2), pyjamas (1), pure (1), procrastination (1).",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-45.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word PINK written in white ink?"
+  },
+  {
+   "day": 291,
+   "date": "2027-09-29",
+   "dueAt": "2027-09-29T16:30:00-04:00",
+   "kind": "age",
+   "text": "My bike is three times as old as my helmet.\n\nIn 8 years, it'll be twice as old.\n\nHow old is my bike right now?\n\nOne of them gets used. It isn't the bike.",
+   "reply": "Answer to yesterday's brain test:\n\n4.\n\nrow 2 word 1, row 4 word 4, row 5 word 3, row 6 word 2."
+  },
+  {
+   "day": 292,
+   "date": "2027-09-30",
+   "dueAt": "2027-09-30T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"v\" hiding among the \"w\"s. Find it. Reply with the row and column.\n\nI found it, lost it, found it again.",
+   "reply": "Answer to yesterday's brain test:\n\n24 years.\n\nMy helmet is 8. Now: 24 = 3 x 8. In 8: 32 = 2 x 16.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-26.png",
+   "assetId": null,
+   "altText": "A grid of the character w with one v hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 293,
+   "date": "2027-10-01",
+   "dueAt": "2027-10-01T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "500 words a minute. Can you keep up? There's a question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 3, column 8.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-20-500wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 500 words a minute, with a question at the end."
+  },
+  {
+   "day": 294,
+   "date": "2027-10-02",
+   "dueAt": "2027-10-02T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n7, 10, 16, 28, 52, ?\n\nGaps are where the secrets live.",
+   "reply": "Answer to yesterday's brain test:\n\nRunning a lake.\n\nThe question was: What did 'running late' turn into?"
+  },
+  {
+   "day": 295,
+   "date": "2027-10-03",
+   "dueAt": "2027-10-03T16:30:00-04:00",
+   "kind": "comb",
+   "text": "Ten people in a group chat. Everyone sends a direct message to everyone else.\n\nHow many messages?\n\nI've muted the group. And the messages.",
+   "reply": "Answer to yesterday's brain test:\n\n100.\n\nThe gaps double: +3, +6, +12, +24, so next is +48."
+  },
+  {
+   "day": 296,
+   "date": "2027-10-04",
+   "dueAt": "2027-10-04T16:30:00-04:00",
+   "kind": "weigh",
+   "text": "3 identical oranges. One is heavier.\n\nYou have a balance scale. What's the fewest weighings that always finds the heavy one?\n\nNo guessing. No luck.",
+   "reply": "Answer to yesterday's brain test:\n\n90.\n\nEach of the 10 sends 9 messages. 10 x 9 = 90."
+  },
+  {
+   "day": 297,
+   "date": "2027-10-05",
+   "dueAt": "2027-10-05T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) T F MLK\n2) BCK T BD\n3) RHTD LFTVRS\n\nMy Sunday, in three clues.",
+   "reply": "Answer to yesterday's brain test:\n\n1.\n\nSplit them into three groups and weigh two. Either side drops, or the heavy one is in the group you left off. Each weighing cuts the field to a third. 3^1 = 3, which covers 3."
+  },
+  {
+   "day": 298,
+   "date": "2027-10-06",
+   "dueAt": "2027-10-06T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nIf you said a word instead of a colour, start again. I did. Three times.",
+   "reply": "Answer to yesterday's brain test:\n\nOUT OF MILK, BACK TO BED, REHEATED LEFTOVERS.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-46.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 299,
+   "date": "2027-10-07",
+   "dueAt": "2027-10-07T16:30:00-04:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn BED into COT, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 4 steps?\n\nDownsizing my sleeping situation, one letter at a time.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: blue, orange, orange, red\nRow 2: blue, orange, purple, pink\nRow 3: red, blue, yellow, yellow\nRow 4: yellow, orange, orange, yellow\nRow 5: yellow, blue, purple, blue\nRow 6: pink, purple, orange, pink"
+  },
+  {
+   "day": 300,
+   "date": "2027-10-08",
+   "dueAt": "2027-10-08T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Riddle time.\n\nI have hands that never wave and a face that never smiles.\nI keep yelling even after you ignore me three times.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nBED, LED, LET, LOT, COT.\n\nOther routes work too, as long as every step is a real word."
+  },
+  {
+   "day": 301,
+   "date": "2027-10-09",
+   "dueAt": "2027-10-09T16:30:00-04:00",
+   "kind": "liar",
+   "text": "The thermostat got turned to 26. Three suspects.\n\nCam: \"Raj is telling the truth.\"\nRaj: \"At least one of Cam and Pia is lying.\"\nPia: \"At least one of Cam and Raj is lying.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nIt was me. Kidding. Probably.",
+   "reply": "Answer to yesterday's brain test:\n\nAn alarm clock."
+  },
+  {
+   "day": 302,
+   "date": "2027-10-10",
+   "dueAt": "2027-10-10T16:30:00-04:00",
+   "kind": "hand",
+   "text": "What do these words have in common?\n\nDEFT\nFIRST\nCHINTZ\nALMOST\n\nIt's not a vibe. It's a rule. Look closer.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Cam, Raj. Lying: Pia.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 303,
+   "date": "2027-10-11",
+   "dueAt": "2027-10-11T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nTook me longer than I'll admit.",
+   "reply": "Answer to yesterday's brain test:\n\nTheir letters are in alphabetical order.\n\nD-E-F-T. F-I-R-S-T. C-H-I-N-T-Z. A-L-M-O-S-T.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-47.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 304,
+   "date": "2027-10-12",
+   "dueAt": "2027-10-12T16:30:00-04:00",
+   "kind": "clock",
+   "text": "A clock says 10:10.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nTen past ten. The time in every watch ad.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1, word 3: BLUE in blue."
+  },
+  {
+   "day": 305,
+   "date": "2027-10-13",
+   "dueAt": "2027-10-13T16:30:00-04:00",
+   "kind": "calendar",
+   "text": "Three days ago was the day before Friday. What's tomorrow?\n\nRead it twice. I read it four times. No shame.",
+   "reply": "Answer to yesterday's brain test:\n\n115 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 10:10 it's 5 degrees past the 10."
+  },
+  {
+   "day": 306,
+   "date": "2027-10-14",
+   "dueAt": "2027-10-14T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nBUTTER ___\nFIRE ___\nDRAGON ___\n\nThis one is a Saturday morning kind of puzzle.",
+   "reply": "Answer to yesterday's brain test:\n\nMonday.\n\nThe day before Friday is Thursday. Three days after Thursday is Sunday, which is today. Tomorrow is Monday."
+  },
+  {
+   "day": 307,
+   "date": "2027-10-15",
+   "dueAt": "2027-10-15T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"x\" hiding among the \"k\"s. Find it. Reply with the row and column.\n\nYour eyes will glide right over it.",
+   "reply": "Answer to yesterday's brain test:\n\nFLY.\n\nBUTTERFLY, FIREFLY, DRAGONFLY.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-27.png",
+   "assetId": null,
+   "altText": "A grid of the character k with one x hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 308,
+   "date": "2027-10-16",
+   "dueAt": "2027-10-16T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word RED written in orange ink?\n\nThis one is mean. I'm sorry. Not that sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 2, column 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-48.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word RED written in orange ink?"
+  },
+  {
+   "day": 309,
+   "date": "2027-10-17",
+   "dueAt": "2027-10-17T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n1, 5, 14, 30, 55, ?\n\nThis one is genuinely hard. Proud of you for trying.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 3 word 1, row 6 word 4."
+  },
+  {
+   "day": 310,
+   "date": "2027-10-18",
+   "dueAt": "2027-10-18T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 550 words a minute. Question at the end.\n\nKeep your eyes on the red letter.",
+   "reply": "Answer to yesterday's brain test:\n\n91.\n\nAdd the next square each time: +4, +9, +16, +25, then +36.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-21-550wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 550 words a minute, with a question at the end."
+  },
+  {
+   "day": 311,
+   "date": "2027-10-19",
+   "dueAt": "2027-10-19T16:30:00-04:00",
+   "kind": "hand",
+   "text": "Six people at a party I didn't want to go to.\n\nEveryone shakes hands with everyone else, once.\n\nHow many handshakes is that?\n\nI left after mine. I had reached my limit.",
+   "reply": "Answer to yesterday's brain test:\n\nTwenty-two.\n\nThe question was: How many years has the guard worked nights?"
+  },
+  {
+   "day": 312,
+   "date": "2027-10-20",
+   "dueAt": "2027-10-20T16:30:00-04:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nA, E, I, O, ?\n\nEasy. A palate cleanser. You're welcome.",
+   "reply": "Answer to yesterday's brain test:\n\n15.\n\nEach of the 6 shakes 5 hands, which makes 30, but that counts every handshake twice. 30 / 2 = 15."
+  },
+  {
+   "day": 313,
+   "date": "2027-10-21",
+   "dueAt": "2027-10-21T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nCount carefully. Your brain will try to read the words instead.",
+   "reply": "Answer to yesterday's brain test:\n\nU.\n\nThe vowels.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-49.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 314,
+   "date": "2027-10-22",
+   "dueAt": "2027-10-22T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"f\" hiding among the \"t\"s. Find it. Reply with the row and column.\n\nEasy mode. Enjoy it while it lasts.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nRED in row 2, WHITE in row 4, PURPLE in row 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-28.png",
+   "assetId": null,
+   "altText": "A grid of the character t with one f hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 315,
+   "date": "2027-10-23",
+   "dueAt": "2027-10-23T16:30:00-04:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) SWTPNTS\n2) CNCLLD PLNS\n3) MTTNS\n\nSelf-care, but make it lazy.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 5, column 6."
+  },
+  {
+   "day": 316,
+   "date": "2027-10-24",
+   "dueAt": "2027-10-24T16:30:00-04:00",
+   "kind": "count",
+   "text": "How many squares can you count?\n\nIf you said the obvious number, look again.",
+   "reply": "Answer to yesterday's brain test:\n\nSWEATPANTS, CANCELLED PLANS, MITTENS.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-11.png",
+   "assetId": null,
+   "altText": "A 5 by 5 grid of lines. How many squares can you count?"
+  },
+  {
+   "day": 317,
+   "date": "2027-10-25",
+   "dueAt": "2027-10-25T16:30:00-04:00",
+   "kind": "percent",
+   "text": "A bath is 50% full. You add half of what's in it. Then you add half again.\n\nHow full is it now?\n\nI should have just had a shower.",
+   "reply": "Answer to yesterday's brain test:\n\n55.\n\nCount each size: 25 + 16 + 9 + 4 + 1 = 55. The big ones are the ones everyone forgets."
+  },
+  {
+   "day": 318,
+   "date": "2027-10-26",
+   "dueAt": "2027-10-26T16:30:00-04:00",
+   "kind": "order",
+   "text": "Four kids lined up for hot chocolate. Work out the order.\n\nDee isn't first.\nGus isn't first.\nCy isn't last.\nCy is right behind Dee.\n\nFirst to last?\n\nI'd have pushed in. I'm not proud.",
+   "reply": "Answer to yesterday's brain test:\n\nOver 100%. It overflowed.\n\n50% + 25% = 75%. Half of 75% is 37.5%, so 112.5%. Towel time."
+  },
+  {
+   "day": 319,
+   "date": "2027-10-27",
+   "dueAt": "2027-10-27T16:30:00-04:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) IAUTRG\n2) IIVLNO\n3) URTTMPE\n\nInstruments I've bought, in my head, many times.",
+   "reply": "Answer to yesterday's brain test:\n\nUma, Dee, Cy, Gus.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 320,
+   "date": "2027-10-28",
+   "dueAt": "2027-10-28T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nGo slow and get them all right, or go fast and get them all wrong. Your call.",
+   "reply": "Answer to yesterday's brain test:\n\nGUITAR, VIOLIN, TRUMPET.\n\nThe theme: music.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-50.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 321,
+   "date": "2027-10-29",
+   "dueAt": "2027-10-29T16:30:00-04:00",
+   "kind": "oddgrid",
+   "text": "There's one \"T\" hiding among the \"I\"s. Find it. Reply with the row and column.\n\nSquint if you need to. I did.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: purple, orange, yellow, purple\nRow 2: orange, blue, pink, white\nRow 3: pink, purple, red, red\nRow 4: orange, yellow, white, orange\nRow 5: orange, purple, purple, pink\nRow 6: white, blue, white, white",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-29.png",
+   "assetId": null,
+   "altText": "A grid of the character I with one T hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 322,
+   "date": "2027-10-30",
+   "dueAt": "2027-10-30T16:30:00-04:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n6, 11, 21, 36, 56, ?\n\nSlow and steady. My favourite pace.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 11, column 4."
+  },
+  {
+   "day": 323,
+   "date": "2027-10-31",
+   "dueAt": "2027-10-31T16:30:00-04:00",
+   "kind": "hand",
+   "text": "What letter comes next?\n\nA, C, F, J, O, ?\n\nI got this one wrong twice and had to lie down.",
+   "reply": "Answer to yesterday's brain test:\n\n81.\n\nThe gaps go up by 5: +5, +10, +15, +20, then +25."
+  },
+  {
+   "day": 324,
+   "date": "2027-11-01",
+   "dueAt": "2027-11-01T16:30:00-04:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nARM ___\nWHEEL ___\nHIGH ___\n\nMedium. Like my effort.",
+   "reply": "Answer to yesterday's brain test:\n\nU.\n\nThe jumps grow by one: +2, +3, +4, +5, +6. O is the 15th letter, add 6 and you land on the 21st. U."
+  },
+  {
+   "day": 325,
+   "date": "2027-11-02",
+   "dueAt": "2027-11-02T16:30:00-04:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nCHAIR.\n\nARMCHAIR, WHEELCHAIR, HIGHCHAIR.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-51.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  },
+  {
+   "day": 326,
+   "date": "2027-11-03",
+   "dueAt": "2027-11-03T16:30:00-04:00",
+   "kind": "jugs",
+   "text": "You have a 6-litre jug and a 11-litre jug. No markings. A tap.\n\nMeasure exactly 4 litres.\n\nHarder than it looks. Most things are.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nWHITE in row 2, GREEN in row 3, WHITE in row 4."
+  },
+  {
+   "day": 327,
+   "date": "2027-11-04",
+   "dueAt": "2027-11-04T16:30:00-04:00",
+   "kind": "riddle",
+   "text": "Quick riddle.\n\nI have a neck but no head.\nI wear a cap and I'm not even cold.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\nFill the 11. Pour the 11 into the 6. Empty the 6. Pour the 11 into the 6. Fill the 11. Pour the 11 into the 6. Empty the 6. Pour the 11 into the 6. Now one jug holds 4."
+  },
+  {
+   "day": 328,
+   "date": "2027-11-05",
+   "dueAt": "2027-11-05T16:30:00-04:00",
+   "kind": "rsvp",
+   "text": "Speed reading test: 600 words a minute. Read it, then answer the question at the end.\n\nNo rewinding. Okay, rewind once.",
+   "reply": "Answer to yesterday's brain test:\n\nA bottle.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-22-600wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 600 words a minute, with a question at the end."
+  },
+  {
+   "day": 329,
+   "date": "2027-11-06",
+   "dueAt": "2027-11-06T16:30:00-04:00",
+   "kind": "countletter",
+   "text": "How many times does the letter O appear in this line?\n\n\"Honestly, I only opened one tab. Now there are forty.\"\n\nBet you miss one.",
+   "reply": "Answer to yesterday's brain test:\n\nSquirrels.\n\nThe question was: Which animal bit the tomatoes?"
+  },
+  {
+   "day": 330,
+   "date": "2027-11-07",
+   "dueAt": "2027-11-07T16:30:00-05:00",
+   "kind": "rate",
+   "text": "A pancake cooks in 2 minutes a side. Your pan holds 2 at once. How fast can you cook 3 pancakes?\n\nIf you said 8, the pan has a better idea.",
+   "reply": "Answer to yesterday's brain test:\n\n6.\n\nHonestly (1), only (1), opened (1), one (1), Now (1), forty (1)."
+  },
+  {
+   "day": 331,
+   "date": "2027-11-08",
+   "dueAt": "2027-11-08T16:30:00-05:00",
+   "kind": "speed",
+   "text": "I jog out at 8 km/h and walk back at 4 km/h.\n\nWhat's my average speed for the whole trip?\n\nNot 6. The walk back drags it down. Literally.",
+   "reply": "Answer to yesterday's brain test:\n\n6 minutes.\n\nCook A and B side 1. Then A side 2 and C side 1. Then B side 2 and C side 2. Three rounds of 2 minutes."
+  },
+  {
+   "day": 332,
+   "date": "2027-11-09",
+   "dueAt": "2027-11-09T16:30:00-05:00",
+   "kind": "ladder",
+   "text": "Word ladder.\n\nTurn SUN into FOG, changing one letter at a time. Every step has to be a real word.\n\nCan you do it in 5 steps?\n\nA whole forecast in a few steps.",
+   "reply": "Answer to yesterday's brain test:\n\n5 and a third km/h.\n\nSay it's 8 km each way: 1 hour out, 2 back. 16 km in 3 hours: 5.33 km/h."
+  },
+  {
+   "day": 333,
+   "date": "2027-11-10",
+   "dueAt": "2027-11-10T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word GREEN written in purple ink?\n\nCount once. Count again. Disagree with yourself.",
+   "reply": "Answer to yesterday's brain test:\n\nSUN, FUN, FAN, FAR, FOR, FOG.\n\nOther routes work too, as long as every step is a real word.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-52.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word GREEN written in purple ink?"
+  },
+  {
+   "day": 334,
+   "date": "2027-11-11",
+   "dueAt": "2027-11-11T16:30:00-05:00",
+   "kind": "oddnum",
+   "text": "Odd one out.\n\n18, 27, 36, 45, 56\n\nThis one hides in plain sight.",
+   "reply": "Answer to yesterday's brain test:\n\n3.\n\nrow 3 word 4, row 5 word 2, row 6 word 3."
+  },
+  {
+   "day": 335,
+   "date": "2027-11-12",
+   "dueAt": "2027-11-12T16:30:00-05:00",
+   "kind": "cube",
+   "text": "A big cube is painted on every side, then cut into 1000 equal little cubes (10 x 10 x 10).\n\nHow many little cubes have no paint?\n\nI'd just buy a new cube.",
+   "reply": "Answer to yesterday's brain test:\n\n56.\n\nThe digits of the others add up to 9. 5 + 6 = 11."
+  },
+  {
+   "day": 336,
+   "date": "2027-11-13",
+   "dueAt": "2027-11-13T16:30:00-05:00",
+   "kind": "price",
+   "text": "A pizza and a pop cost $15.60 together.\nThe pizza costs $13.20 more than the pop.\n\nHow much is the pop?\n\nThe pop is not $2.40. I wish.",
+   "reply": "Answer to yesterday's brain test:\n\n512.\n\nThe untouched inside is an 8x8x8 block: 512."
+  },
+  {
+   "day": 337,
+   "date": "2027-11-14",
+   "dueAt": "2027-11-14T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n3, 6, 11, 18, 27, ?\n\nIf you got it, take a nap. You earned it.",
+   "reply": "Answer to yesterday's brain test:\n\n$1.20.\n\nThe pizza is $14.40. That's $13.20 more than $1.20, and together they're $15.60."
+  },
+  {
+   "day": 338,
+   "date": "2027-11-15",
+   "dueAt": "2027-11-15T16:30:00-05:00",
+   "kind": "clock",
+   "text": "A clock says 1:50.\n\nWhat's the smaller angle between the hour hand and the minute hand?\n\nTen to two. Hands everywhere.",
+   "reply": "Answer to yesterday's brain test:\n\n38.\n\nSquare numbers plus two: 1+2, 4+2, 9+2, 16+2, 25+2, then 36+2."
+  },
+  {
+   "day": 339,
+   "date": "2027-11-16",
+   "dueAt": "2027-11-16T16:30:00-05:00",
+   "kind": "lettermath",
+   "text": "If MOON = 51 and STAR = 50, what does SUN equal?\n\nBackwards alphabet. Like my sleep schedule.",
+   "reply": "Answer to yesterday's brain test:\n\n115 degrees.\n\nThe minute hand moves 6 degrees a minute. The hour hand moves half a degree a minute, so by 1:50 it's 25 degrees past the 1."
+  },
+  {
+   "day": 340,
+   "date": "2027-11-17",
+   "dueAt": "2027-11-17T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"O\" hiding among the \"0\"s. Find it. Reply with the row and column.\n\nThis one is evil. I made it. I'm sorry.",
+   "reply": "Answer to yesterday's brain test:\n\nSUN = 27.\n\nEach letter is worth its place in the alphabet, counted backwards: Z = 1, Y = 2, all the way to A = 26. Add them up.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-30.png",
+   "assetId": null,
+   "altText": "A grid of the character 0 with one O hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 341,
+   "date": "2027-11-18",
+   "dueAt": "2027-11-18T16:30:00-05:00",
+   "kind": "hidden",
+   "text": "There's a hidden body part in each sentence. The letters run across the spaces.\n\n1) Ash and Sam are late again.\n2) Omar meets us at six.\n3) Go to every meeting.\n\nHarder than it looks. Like folding a fitted sheet.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 8, column 2."
+  },
+  {
+   "day": 342,
+   "date": "2027-11-19",
+   "dueAt": "2027-11-19T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Say the colour of the ink, not the word. Out loud. Time yourself.\n\nGo slow and get them all right, or go fast and get them all wrong. Your call.",
+   "reply": "Answer to yesterday's brain test:\n\nHAND, ARM, TOE.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-53.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Say the colour of the ink, not the word. Out loud. Time yourself."
+  },
+  {
+   "day": 343,
+   "date": "2027-11-20",
+   "dueAt": "2027-11-20T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "650 words a minute. Can you keep up? There's a question at the end.\n\nI made it and I still had to watch it twice.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 1: red, red, orange, yellow\nRow 2: orange, blue, pink, blue\nRow 3: green, yellow, orange, pink\nRow 4: yellow, yellow, blue, red\nRow 5: white, blue, green, pink\nRow 6: blue, orange, pink, white",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-23-650wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 650 words a minute, with a question at the end."
+  },
+  {
+   "day": 344,
+   "date": "2027-11-21",
+   "dueAt": "2027-11-21T16:30:00-05:00",
+   "kind": "vowels",
+   "text": "The vowels are missing. Fill them back in.\n\n1) NRD MLS\n2) SLPPRS\n3) NPTM\n\nThings that live in my head rent-free.",
+   "reply": "Answer to yesterday's brain test:\n\nSix.\n\nThe question was: How many people left the chat?"
+  },
+  {
+   "day": 345,
+   "date": "2027-11-22",
+   "dueAt": "2027-11-22T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Last Christmas was on a Friday.\n\nWhat day of the week will this Christmas be?\n\nNo calendar. No phone. Just you and a vague memory of how years work.",
+   "reply": "Answer to yesterday's brain test:\n\nUNREAD EMAILS, SLIPPERS, NAPTIME."
+  },
+  {
+   "day": 346,
+   "date": "2027-11-23",
+   "dueAt": "2027-11-23T16:30:00-05:00",
+   "kind": "wordprop",
+   "text": "What do these words have in common?\n\nSTRESSED\nDRAWER\nLIVE\nDIAPER\n\nOne of them explains my whole personality.",
+   "reply": "Answer to yesterday's brain test:\n\nSaturday.\n\n2027 isn't a leap year, so a year later is 52 weeks and 1 day. Everything slides forward one day.\n\nIt also means I have 11 months to start shopping. I won't."
+  },
+  {
+   "day": 347,
+   "date": "2027-11-24",
+   "dueAt": "2027-11-24T16:30:00-05:00",
+   "kind": "letseq",
+   "text": "What letter comes next?\n\nY, V, R, M, ?\n\nHard one. Backwards and growing. Like a hangover.",
+   "reply": "Answer to yesterday's brain test:\n\nRead backwards, each one is a different word: DESSERTS, REWARD, EVIL, REPAID."
+  },
+  {
+   "day": 348,
+   "date": "2027-11-25",
+   "dueAt": "2027-11-25T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"n\" hiding among the \"r\"s. Find it. Reply with the row and column.\n\nUnder 10 seconds and you have better eyes than me.",
+   "reply": "Answer to yesterday's brain test:\n\nG.\n\nGoing backwards, the jumps grow: back 3, back 4, back 5, then back 6.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-31.png",
+   "assetId": null,
+   "altText": "A grid of the character r with one n hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 349,
+   "date": "2027-11-26",
+   "dueAt": "2027-11-26T16:30:00-05:00",
+   "kind": "calendar",
+   "text": "If yesterday was two days after Monday, what day is three days from now?\n\nRead it twice. I read it four times. No shame.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 12, column 7."
+  },
+  {
+   "day": 350,
+   "date": "2027-11-27",
+   "dueAt": "2027-11-27T16:30:00-05:00",
+   "kind": "comb",
+   "text": "Seven people. Everyone high-fives everyone else once.\n\nHow many high fives?\n\nI'm the one who leaves people hanging.",
+   "reply": "Answer to yesterday's brain test:\n\nSunday.\n\nTwo days after Monday is Wednesday. That was yesterday, so today is Thursday. Three days on is Sunday."
+  },
+  {
+   "day": 351,
+   "date": "2027-11-28",
+   "dueAt": "2027-11-28T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. Only one word is written in its own colour. Find it.\n\nJust one. It's hiding in plain sight.",
+   "reply": "Answer to yesterday's brain test:\n\n21.\n\n7 x 6 = 42, but every high five is counted twice: 21.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-54.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. Only one word is written in its own colour. Find it."
+  },
+  {
+   "day": 352,
+   "date": "2027-11-29",
+   "dueAt": "2027-11-29T16:30:00-05:00",
+   "kind": "liar",
+   "text": "Somebody used my mug. Three suspects.\n\nLiv: \"All three of us are lying.\"\nNia: \"At least one of Liv and Sal is lying.\"\nSal: \"Liv is telling the truth.\"\n\nEach one is either always honest or lying. Who's telling the truth?\n\nThere are 14 mugs. They chose mine.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 2, word 4: ORANGE in orange."
+  },
+  {
+   "day": 353,
+   "date": "2027-11-30",
+   "dueAt": "2027-11-30T16:30:00-05:00",
+   "kind": "anagram",
+   "text": "Three anagrams. One theme.\n\n1) ECOMT\n2) LTNAEP\n3) AXYGAL\n\nThings further away than my motivation. Barely.",
+   "reply": "Answer to yesterday's brain test:\n\nHonest: Nia. Lying: Liv, Sal.\n\nTry it: with that split every statement matches its speaker, and no other split works."
+  },
+  {
+   "day": 354,
+   "date": "2027-12-01",
+   "dueAt": "2027-12-01T16:30:00-05:00",
+   "kind": "order",
+   "text": "Five friends ordered pizza, one at a time. Work out the order.\n\nEli is right behind Nia.\nEli is somewhere ahead of Sal.\nRaj is somewhere ahead of Nia.\nRaj isn't first.\n\nFirst to last?\n\nMine was the last slice. It always is.",
+   "reply": "Answer to yesterday's brain test:\n\nCOMET, PLANET, GALAXY.\n\nThe theme: space."
+  },
+  {
+   "day": 355,
+   "date": "2027-12-02",
+   "dueAt": "2027-12-02T16:30:00-05:00",
+   "kind": "numseq",
+   "text": "What comes next?\n\n2, 12, 36, 80, 150, ?\n\nExpert level. I needed a snack halfway through.",
+   "reply": "Answer to yesterday's brain test:\n\nMax, Raj, Nia, Eli, Sal.\n\nEvery clue fits that order, and no other order fits them all."
+  },
+  {
+   "day": 356,
+   "date": "2027-12-03",
+   "dueAt": "2027-12-03T16:30:00-05:00",
+   "kind": "hand",
+   "text": "Next number?\n\n3, 4, 7, 11, 18, 29, ?\n\nLike my open browser tabs, it only goes up.",
+   "reply": "Answer to yesterday's brain test:\n\n252.\n\nn x n x (n + 1): 1x1x2, 2x2x3, 3x3x4, 4x4x5, 5x5x6, then 6x6x7 = 252."
+  },
+  {
+   "day": 357,
+   "date": "2027-12-04",
+   "dueAt": "2027-12-04T16:30:00-05:00",
+   "kind": "riddle",
+   "text": "Riddle. No googling.\n\nI go all the way around the house and never go in.\n\nWhat am I?",
+   "reply": "Answer to yesterday's brain test:\n\n47.\n\nEach number is the two before it added together. 18 + 29 = 47."
+  },
+  {
+   "day": 358,
+   "date": "2027-12-05",
+   "dueAt": "2027-12-05T16:30:00-05:00",
+   "kind": "age",
+   "text": "My houseplant is four times as old as my mug.\n\nIn 2 years, it'll be twice as old.\n\nHow old is my houseplant right now?\n\nI've kept the mug alive longer. Make of that what you will.",
+   "reply": "Answer to yesterday's brain test:\n\nA fence. (Or the path. I'll allow it.)"
+  },
+  {
+   "day": 359,
+   "date": "2027-12-06",
+   "dueAt": "2027-12-06T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many times is the word YELLOW written in white ink?\n\nNot the colour. Not the word. Both.",
+   "reply": "Answer to yesterday's brain test:\n\n4 years.\n\nMy mug is 1. Now: 4 = 4 x 1. In 2: 6 = 2 x 3.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-55.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many times is the word YELLOW written in white ink?"
+  },
+  {
+   "day": 360,
+   "date": "2027-12-07",
+   "dueAt": "2027-12-07T16:30:00-05:00",
+   "kind": "count",
+   "text": "How many rectangles can you count? Squares count too.\n\nCount the big ones too.",
+   "reply": "Answer to yesterday's brain test:\n\n2.\n\nrow 2 word 1, row 6 word 2.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-count-12.png",
+   "assetId": null,
+   "altText": "A 3 by 4 grid of lines. How many rectangles can you count? Squares count too."
+  },
+  {
+   "day": 361,
+   "date": "2027-12-08",
+   "dueAt": "2027-12-08T16:30:00-05:00",
+   "kind": "compound",
+   "text": "What one word fits after all three?\n\nNOTE ___\nCHECK ___\nTEXT ___\n\nGo with your gut.",
+   "reply": "Answer to yesterday's brain test:\n\n60.\n\nPick any two of the 5 vertical lines and any two of the 4 horizontal lines: 10 x 6 = 60."
+  },
+  {
+   "day": 362,
+   "date": "2027-12-09",
+   "dueAt": "2027-12-09T16:30:00-05:00",
+   "kind": "oddgrid",
+   "text": "There's one \"g\" hiding among the \"q\"s. Find it. Reply with the row and column.\n\nI found it, lost it, found it again.",
+   "reply": "Answer to yesterday's brain test:\n\nBOOK.\n\nNOTEBOOK, CHECKBOOK, TEXTBOOK.",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-oddgrid-32.png",
+   "assetId": null,
+   "altText": "A grid of the character q with one g hidden among them, with numbered rows and columns."
+  },
+  {
+   "day": 363,
+   "date": "2027-12-10",
+   "dueAt": "2027-12-10T16:30:00-05:00",
+   "kind": "rsvp",
+   "text": "How fast can you read? This one runs at 700 words a minute. Question at the end.\n\nReply with your answer before you check.",
+   "reply": "Answer to yesterday's brain test:\n\nRow 11, column 5.",
+   "mediaType": "video",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-speedread-24-700wpm.mp4",
+   "assetId": null,
+   "altText": "Speed reading test video, 700 words a minute, with a question at the end."
+  },
+  {
+   "day": 364,
+   "date": "2027-12-11",
+   "dueAt": "2027-12-11T16:30:00-05:00",
+   "kind": "stroop",
+   "text": "Stroop test. How many words are written in their own colour?\n\nYour brain reads first and looks second. That's the trap.",
+   "reply": "Answer to yesterday's brain test:\n\nQuarter past ten.\n\nThe question was: When did the manager join the conga line?",
+   "mediaType": "image",
+   "mediaUrl": "https://raw.githubusercontent.com/AnCsCard/cards/main/brain/uu-stroop-56.png",
+   "assetId": null,
+   "altText": "Stroop test card: colour words printed in different ink colours. How many words are written in their own colour?"
+  }
+ ]
+}
